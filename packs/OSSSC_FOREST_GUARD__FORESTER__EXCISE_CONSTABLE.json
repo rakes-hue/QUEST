@@ -1,0 +1,1406 @@
+{
+  "paperId": "OSSSC_FOREST_GUARD__FORESTER__EXCISE_CONSTABLE",
+  "title": "OSSSC Forest Guard, Forester, Excise Constable 2025-26 (18-April-2026 - 1st Shift)",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "subject": "Mathematics",
+      "questionText": "Subtracting 2% of X from X is the same as multiplying X by:",
+      "questionTextOdia": "",
+      "options": [
+        "0.02",
+        "0.002",
+        "0.98",
+        "0.5"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 2,
+      "subject": "Mathematics",
+      "questionText": "A recipe for lemonade requires 4 lemons to make 5 glasses of lemonade. How many lemons will be needed to make 15 glasses of lemonade, assuming the taste and ratio remain the same?",
+      "questionTextOdia": "",
+      "options": [
+        "12",
+        "15",
+        "9",
+        "10"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 3,
+      "subject": "Mathematics",
+      "questionText": "Chetan has two grandsons Vipul and Kanchan. 16-year-old Vipul gets some money from Chetan's wealth and 17-year-old Kanchan gets rest of the money. But Vipul and Kanchan will get money only when they turn 25 years old. Till then the money is in a bank getting interest at rate 10% compounded annually. When both turn 25, they receive the same amount. How much had Chetan given Kanchan (in ₹) initially, if total money with Chetan was ₹23,100?",
+      "questionTextOdia": "",
+      "options": [
+        "11,000",
+        "12,450",
+        "12,100",
+        "10,750"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 4,
+      "subject": "Mathematics",
+      "questionText": "If the area of the base of a cone is 50.24 cm², the curved surface area is 62.8 cm² and the find the volume of the cone (correct to two places of decimal use π = 3.14).",
+      "questionTextOdia": "",
+      "options": [
+        "50.24 cm3",
+        "49.16 cm3",
+        "52.18 cm3",
+        "56.48 cm3"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 5,
+      "subject": "Mathematics",
+      "questionText": "A shopkeeper sells an item for ₹661.2 after giving two successive discounts of 80% and 90% on its marked price. Had he not given any discount, he would have earned a profit of 25%. What is the cost price (in ₹) of the item?",
+      "questionTextOdia": "",
+      "options": [
+        "26,433",
+        "26,478",
+        "26,448",
+        "26,472"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 6,
+      "subject": "Mathematics",
+      "questionText": "In a tournament, the numbers of male and female participants are 20 and 30, respectively. If the number of male participants increases by 20% and the number of female participants increases by 10%, what will be the overall percentage increase in the total number of participants in the tournament?",
+      "questionTextOdia": "",
+      "options": [
+        "13%",
+        "15%",
+        "14%",
+        "12%"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 7,
+      "subject": "Mathematics",
+      "questionText": "A started some business with ₹48,000. After 4 months, B joined him with ₹36,000. After some more time, C joined them with ₹24,000. At the end of the year, out of total profit of ₹31,780, C gets ₹4,540 as his share. How many months after B joined the business, did C join?",
+      "questionTextOdia": "",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "2"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 8,
+      "subject": "Mathematics",
+      "questionText": "Simplify: {(12/21) ÷ (12/6)} ÷ (4/10 × 20/12 + 5/7) + 6/9 ÷ 29/19 of 19/9",
+      "questionTextOdia": "",
+      "options": [
+        "17/30",
+        "12/29",
+        "15/20",
+        "7/23"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 9,
+      "subject": "Mathematics",
+      "questionText": "The simplification of (0.56̅ + 0.28̅ + 0.96̅) yields the result:",
+      "questionTextOdia": "",
+      "options": [
+        "1.79̅",
+        "1.81̅",
+        "1.80",
+        "1.80̅"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 10,
+      "subject": "Mathematics",
+      "questionText": "Two circles of radii 13 cm and 11 cm intersect at two points. If the distance between their centres is 20 cm, what is the length (in cm) of their common chord?",
+      "questionTextOdia": "",
+      "options": [
+        "11.8",
+        "12.6",
+        "13.2",
+        "10.6"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 11,
+      "subject": "Mathematics",
+      "questionText": "What is the median of the following distribution 43, 76, 18, 80, 30, 43, 49, 80, 26, 25, 89, 88, 74, 18 and 28?",
+      "questionTextOdia": "",
+      "options": [
+        "49",
+        "43",
+        "46",
+        "41"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 12,
+      "subject": "Mathematics",
+      "questionText": "Sachin, Rohit, and Ravindra together can complete a task in 6 days. Rohit alone can complete the task in 12 days, and Ravindra alone can complete it in 18 days. How many days will Sachin alone take to complete the task?",
+      "questionTextOdia": "",
+      "options": [
+        "24 days",
+        "36 days",
+        "32 days",
+        "28 days"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 13,
+      "subject": "Mathematics",
+      "questionText": "The mean proportional of two numbers is four times the first number. Then the second number is ____ times the first number.",
+      "questionTextOdia": "",
+      "options": [
+        "8",
+        "16",
+        "2",
+        "4"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 14,
+      "subject": "Mathematics",
+      "questionText": "A train is scheduled to cover a certain distance D km at a uniform speed S km/hr. In reality it runs 6 km/hr slower than scheduled and arrives 15 minutes late. If it had run 6 km/hr faster than scheduled, it would have arrived 10 minutes early. In how many hours will it cover (D - 5) km at the speed of (S - 10) km/hr?",
+      "questionTextOdia": "",
+      "options": [
+        "1 hour 15 minutes",
+        "1 hour 12 minutes",
+        "1 hour 9 minutes",
+        "1 hour 18 minutes"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 15,
+      "subject": "Mathematics",
+      "questionText": "The speed of a boat in still water is 9 km/hr. It covers a distance of 36 km upstream in 5 hours. What is the speed of the stream?",
+      "questionTextOdia": "",
+      "options": [
+        "2 km/hr",
+        "2.5 km/hr",
+        "1.8 km/hr",
+        "4 km/hr"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 16,
+      "subject": "Mathematics",
+      "questionText": "Pipe A can fill a tank in 11 hours, pipe B can fill the same tank in 22 hours, and pipe C can fill the same tank in 10 hours. The time taken by them (in hours) to fill the same tank, if they operate together, is:",
+      "questionTextOdia": "",
+      "options": [
+        "4 3/13",
+        "2 3/13",
+        "8 3/13",
+        "3 3/13"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 17,
+      "subject": "Mathematics",
+      "questionText": "An article is bought for ₹100 and sold at a 5% profit. It is then sold at a 10% loss. What is the final selling price?",
+      "questionTextOdia": "",
+      "options": [
+        "₹95",
+        "₹99",
+        "₹95.50",
+        "₹94.50"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 18,
+      "subject": "Mathematics",
+      "questionText": "The present ages of two persons are in the ratio 1 : 3. If the difference between their ages is 36 years, then the sum of their ages is:",
+      "questionTextOdia": "",
+      "options": [
+        "72 years",
+        "80 years",
+        "76 years",
+        "84 years"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 19,
+      "subject": "Mathematics",
+      "questionText": "The average weight (in kg) of a family of five members whose weights are 40 kg, 49 kg, 57 kg, 67 kg and 39 kg is:",
+      "questionTextOdia": "",
+      "options": [
+        "51.4",
+        "49.4",
+        "52.4",
+        "50.4"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 20,
+      "subject": "Mathematics",
+      "questionText": "The average runs scored by a batsman in 22 matches is 40 runs. In the next 10 matches, the batsman scored an average of 16 runs. Find his average (in runs) in all the 32 matches.",
+      "questionTextOdia": "",
+      "options": [
+        "33.5",
+        "34.5",
+        "32.5",
+        "31.5"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 21,
+      "subject": "General Studies",
+      "questionText": "Which particular region within Odisha saw the systematic inception of the Prajamandal Movement during the early 1930s?",
+      "questionTextOdia": "",
+      "options": [
+        "The southern plateau",
+        "The Garjat states",
+        "The coastal plains",
+        "The northern hilly tracts"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 22,
+      "subject": "General Studies",
+      "questionText": "Which of the following was the main cause of the Swadeshi Movement of 1905?",
+      "questionTextOdia": "",
+      "options": [
+        "Jallianwala Bagh massacre",
+        "Simon Commission",
+        "Partition of Bengal",
+        "Rowlatt Act"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 23,
+      "subject": "General Studies",
+      "questionText": "Which of the following is an allotrope of carbon that conducts electricity?",
+      "questionTextOdia": "",
+      "options": [
+        "Graphite",
+        "Charcoal",
+        "Diamond",
+        "Coal"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 24,
+      "subject": "General Studies",
+      "questionText": "Which of the following are 'fundamental in the governance of the country', and it is the duty of the State to apply these principles in making laws in India?",
+      "questionTextOdia": "",
+      "options": [
+        "Directive Principles of State Policy",
+        "Constitutional Amendments",
+        "Fundamental Rights",
+        "Preamble of the Constitution"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 25,
+      "subject": "General Studies",
+      "questionText": "The tribal dance form 'Bhotiya' is practiced by the Bhotiya tribe in which region of India?",
+      "questionTextOdia": "",
+      "options": [
+        "Himachal Pradesh",
+        "Sikkim",
+        "Uttarakhand",
+        "Arunachal Pradesh"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 26,
+      "subject": "General Studies",
+      "questionText": "In January 2026, which organisation commissioned the pollution control vessel 'Samudra Pratap'?",
+      "questionTextOdia": "",
+      "options": [
+        "Shipping Corporation of India",
+        "Defence Research and Development Organisation",
+        "Indian Coast Guard",
+        "Indian Navy"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 27,
+      "subject": "General Studies",
+      "questionText": "Which neighboring state borders Odisha on the North East?",
+      "questionTextOdia": "",
+      "options": [
+        "Andhra Pradesh",
+        "Chhattisgarh",
+        "Jharkhand",
+        "West Bengal"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 28,
+      "subject": "General Studies",
+      "questionText": "Which function is NOT performed by the cytoplasm?",
+      "questionTextOdia": "",
+      "options": [
+        "Suspending cell organelles",
+        "Allowing movement of materials inside the cell",
+        "Facilitating metabolic activities",
+        "Maintaining cell rigid structure externally"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 29,
+      "subject": "General Studies",
+      "questionText": "The scheme Samruddha Sahar, or Samrudha Sahar, approved in Odisha is meant for which area of development?",
+      "questionTextOdia": "",
+      "options": [
+        "Textile industry only",
+        "Planned urbanisation and regional development",
+        "Coastal-fisheries only",
+        "Rural agricultural development"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 30,
+      "subject": "General Studies",
+      "questionText": "In the \"DALKHAI\" initiative, announced by the Government of Odisha in February 2026 to ensure sustainable livelihoods, what does the letter 'K' stand for?",
+      "questionTextOdia": "",
+      "options": [
+        "Krushi",
+        "Key resources",
+        "Kinship",
+        "Knowledge"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 31,
+      "subject": "General Studies",
+      "questionText": "Chilika Lake supports which major economic activity that benefits local communities?",
+      "questionTextOdia": "",
+      "options": [
+        "Coal mining",
+        "Pearl diving",
+        "Aquaculture",
+        "Silk farming"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 32,
+      "subject": "General Studies",
+      "questionText": "Kumar Gandharva and Gangubai Hangal, both prominent figures of Hindustani classical music, are known as",
+      "questionTextOdia": "",
+      "options": [
+        "Sarod players",
+        "Sitar players",
+        "Classical vocalists",
+        "Tabla players"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 33,
+      "subject": "General Studies",
+      "questionText": "What is the criterion for a person born between 26 January 1950 and 1 July 1987 to be considered as a citizen of India by birth?",
+      "questionTextOdia": "",
+      "options": [
+        "If they applied for citizenship before attaining the age of 18 years",
+        "Simply by virtue of their birth in India",
+        "Only if both parents were citizens of India",
+        "If either of their parents was a citizen of India"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 34,
+      "subject": "General Studies",
+      "questionText": "Which of the following best describes structural unemployment?",
+      "questionTextOdia": "",
+      "options": [
+        "Unemployment caused by population growth and labour force increase",
+        "Unemployment caused by temporary slowdown in industrial activities",
+        "Unemployment caused by seasonal changes in agricultural production",
+        "Unemployment caused by mismatch between skills and job requirements"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 35,
+      "subject": "General Studies",
+      "questionText": "Which island group features storm beaches made of cobbles, pebbles, and boulders?",
+      "questionTextOdia": "",
+      "options": [
+        "Andaman Islands",
+        "Lakshadweep Islands",
+        "Rameswaram",
+        "Great Nicobar"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 36,
+      "subject": "General Studies",
+      "questionText": "Who composed the song \"Vande Mataram,\" a rallying cry during the Swadeshi movement?",
+      "questionTextOdia": "",
+      "options": [
+        "Rabindranath Tagore",
+        "Subramania Bharati",
+        "Bankim Chandra Chattopadhyay",
+        "Aurobindo Ghosh"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 37,
+      "subject": "General Studies",
+      "questionText": "Dolomite deposits are available plentily in only which district of Odisha?",
+      "questionTextOdia": "",
+      "options": [
+        "Jajpur",
+        "Keonjhar",
+        "Balangir",
+        "Sundargarh"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 38,
+      "subject": "General Studies",
+      "questionText": "Three resistors of resistance R, R/2, and 2R are connected in parallel across a voltage source V. If the total equivalent resistance is Rp what is the correct ratio R/Rp?",
+      "questionTextOdia": "",
+      "options": [
+        "2/7",
+        "7/2",
+        "3",
+        "1/3"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 39,
+      "subject": "General Studies",
+      "questionText": "What was the 80th anniversary theme of the United Nations, celebrated in October 2025?",
+      "questionTextOdia": "",
+      "options": [
+        "\"Building Our Future Together\"",
+        "\"Peace, Prosperity and People\"",
+        "\"Global Cooperation for Tomorrow\"",
+        "\"One World, One Future\""
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 40,
+      "subject": "General Studies",
+      "questionText": "The Finance Commission of India is appointed under which Article of the Indian Constitution?",
+      "questionTextOdia": "",
+      "options": [
+        "Article 290",
+        "Article 285",
+        "Article 295",
+        "Article 280"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 41,
+      "subject": "General Studies",
+      "questionText": "Which political party emerged as the single largest party in the Bihar Assembly elections of 2025?",
+      "questionTextOdia": "",
+      "options": [
+        "Bharatiya Janata Party",
+        "Rashtriya Janata Dal",
+        "Indian National Congress",
+        "Janata Dal (United)"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 42,
+      "subject": "General Studies",
+      "questionText": "In March 2026, the ASMITA League initiative was associated with which occasion?",
+      "questionTextOdia": "",
+      "options": [
+        "National Girl Child Day event",
+        "National Sports Day celebrations",
+        "Khelo India Youth Games event",
+        "International Women's Day celebrations"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 43,
+      "subject": "General Studies",
+      "questionText": "According to the Census of India 2011, which of the following statements correctly reflects the change in literacy rates between 2001 and 2011?",
+      "questionTextOdia": "",
+      "options": [
+        "Literacy rate remained unchanged across both genders",
+        "Literacy rate increased more among males than females",
+        "Literacy rate increased more among females than males",
+        "Literacy rate declined among females and increased among males"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 44,
+      "subject": "General Studies",
+      "questionText": "Which of the following is the largest ocean in the world?",
+      "questionTextOdia": "",
+      "options": [
+        "Pacific Ocean",
+        "Southern Ocean",
+        "Indian Ocean",
+        "Atlantic Ocean"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 45,
+      "subject": "General Studies",
+      "questionText": "What was the primary reason for the reduction in damages during Cyclone Dana (2024) along Odisha's coast?",
+      "questionTextOdia": "",
+      "options": [
+        "Offshore wind farms",
+        "Mangrove forests in Bhitarkanika",
+        "Coral reef barriers",
+        "Seawalls and artificial embankments"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 46,
+      "subject": "English",
+      "questionText": "Identify the segment of the given sentences that contains an error.\nI attended the workshop / and met several influential individuals. / Their motivational speeches inspire me / to pursue my professional goals further.",
+      "questionTextOdia": "",
+      "options": [
+        "Their motivational speeches inspire me",
+        "and met several influential individuals.",
+        "I attended the workshop",
+        "to pursue my professional goals further."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 47,
+      "subject": "English",
+      "questionText": "The following sentence has been divided into four segments. Identify the segment that contains an error.\nThe diligent student completed his / lengthy research project in the / small library on a bright, / furious morning with great success.",
+      "questionTextOdia": "",
+      "options": [
+        "lengthy research project in the",
+        "furious morning with great success.",
+        "small library on a bright,",
+        "The diligent student completed his"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 48,
+      "subject": "English",
+      "questionText": "Select the CORRECTLY formed passive sentence from the options given below.",
+      "questionTextOdia": "",
+      "options": [
+        "The annual institutional audit is being conduct by an independent panel of external reviewers appointed by the governing board.",
+        "The annual institutional audit is being conducted by an independent panel of external reviewers appointed by the governing board.",
+        "The annual institutional audit has being conducted by an independent panel of external reviewers appointed by the governing board.",
+        "The annual institutional audit is been conducted by an independent panel of external reviewers appointed by the governing board."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 49,
+      "subject": "English",
+      "questionText": "Select the option from the given alternatives that can be used as a one-word substitute for the highlighted phrase.\nThe authorities quickly responded when the act of forcibly taking control of a vehicle, especially an aircraft was reported at the airport.",
+      "questionTextOdia": "",
+      "options": [
+        "looting",
+        "hijacking",
+        "kidnapping",
+        "sabotaging"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 50,
+      "subject": "English",
+      "questionText": "Select the word which means the same as the underlined group of words in the given sentence.\nThe soldier was honoured with a bravery medal that was given to his family after he had already died in battle, in recognition of his extraordinary courage during the conflict.",
+      "questionTextOdia": "",
+      "options": [
+        "Posthumous",
+        "Honorary",
+        "Memorial",
+        "Symbolic"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 51,
+      "subject": "English",
+      "questionText": "Complete the sentence with the correct past tense form.\nBy the time the show started, everyone ________ their seats.",
+      "questionTextOdia": "",
+      "options": [
+        "have found",
+        "had found",
+        "found",
+        "was finding"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 52,
+      "subject": "English",
+      "questionText": "In the question given below, a part of the sentence may be incorrect. Below are given alternatives which may improve the sentence. Choose the correct alternative.\nWe all have seen that they answered the questions very correct.",
+      "questionTextOdia": "",
+      "options": [
+        "We all have seen that they answered the questions very correcting.",
+        "We all have seen that they answered the questions very correctly.",
+        "We all have seen that they answered the questions very correct manner.",
+        "We all have seen that they answered the questions very correct way."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 53,
+      "subject": "English",
+      "questionText": "Select the most appropriate meaning of the given idiom.\nTo beard the lion in his den",
+      "questionTextOdia": "",
+      "options": [
+        "To face a dangerous adversary on their own ground",
+        "To provoke someone into making a mistake",
+        "To challenge authority indirectly through others",
+        "To risk humiliation by speaking out publicly"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 54,
+      "subject": "English",
+      "questionText": "Choose the correct meaning of the given idiom.\nCost an arm and a leg",
+      "questionTextOdia": "",
+      "options": [
+        "To lose everything",
+        "To be difficult to achieve",
+        "To cause pain",
+        "To be very expensive"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 55,
+      "subject": "English",
+      "questionText": "Identify the sentence that demonstrates the grammatically correct usage of Indirect Speech.",
+      "questionTextOdia": "",
+      "options": [
+        "The waiter asked if we were ready to order our meal.",
+        "The coach told the team you need to practice more.",
+        "My friend said that she had already finishes her project.",
+        "The librarian told us that please stay quiet in the study area."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 56,
+      "subject": "English",
+      "questionText": "Identify the sentence which is incorrect.",
+      "questionTextOdia": "",
+      "options": [
+        "The manager spoke politely to the new employees.",
+        "The students listened attentively during the lecture.",
+        "The solution appeared uniquely perfect after the final revision.",
+        "She completed the assignment quickly before the deadline."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 57,
+      "subject": "English",
+      "questionText": "Out of the four alternatives, choose the one that can be used as a substitute for the bracketed word segment.\nA/An (building or room where images of stars, planets, and other celestial objects are shown on a dome) helps students learn about space.",
+      "questionTextOdia": "",
+      "options": [
+        "planetarium",
+        "science museum",
+        "auditorium",
+        "laboratory"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 58,
+      "subject": "English",
+      "questionText": "Select the most appropriate antonym of the underlined word in the given sentence.\nThe new law was designed to mitigate pollution.",
+      "questionTextOdia": "",
+      "options": [
+        "reduce",
+        "aggravate",
+        "ease",
+        "lessen"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 59,
+      "subject": "English",
+      "questionText": "Rearrange the jumbled segments to form a coherent statement.\n(P) requires patience and practice / (Q) learning a new language / (R) but opens many opportunities / (S) for communication",
+      "questionTextOdia": "",
+      "options": [
+        "SRPQ",
+        "PQRS",
+        "QPRS",
+        "RSQP"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 60,
+      "subject": "English",
+      "questionText": "Identify the antonym of the highlighted word in the sentence.\nThe manager's lenient attitude led to frequent rule violations.",
+      "questionTextOdia": "",
+      "options": [
+        "tolerant",
+        "stringent",
+        "permissive",
+        "indulgent"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 61,
+      "subject": "English",
+      "questionText": "Comprehension: Read the given passage carefully and answer the questions that follow.\nAn Ice Age refers to a long period in Earth's history when global temperatures dropped significantly, causing large areas of the planet to be covered with ice sheets and glaciers. Scientists believe that several Ice Ages have occurred over millions of years due to changes in Earth's climate, atmosphere, and orbit around the sun. During these periods, glaciers slowly expanded from the polar regions and covered large parts of continents. The most recent Ice Age ended about 11,700 years ago, marking the beginning of the current warm period known as the Holocene epoch. Many prehistoric animals such as mammoths, saber-toothed cats, and giant sloths lived during the last Ice Age. Early humans also existed during this time and adapted to extremely cold environments by using tools, clothing, and fire. Studying Ice Ages helps scientists understand climate change and how natural environmental shifts have influenced the development of life on Earth.\n\nSubQuestion No: 61\nWhich of the following would be the most appropriate title for the passage?",
+      "questionTextOdia": "",
+      "options": [
+        "The Development of Early Human Tools",
+        "The Discovery of Prehistoric Animals",
+        "The Ice Age: Earth's Period of Extreme Cold",
+        "The Formation of Modern Oceans"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 62,
+      "subject": "English",
+      "questionText": "Comprehension: Read the given passage carefully and answer the questions that follow.\nAn Ice Age refers to a long period in Earth's history when global temperatures dropped significantly, causing large areas of the planet to be covered with ice sheets and glaciers. Scientists believe that several Ice Ages have occurred over millions of years due to changes in Earth's climate, atmosphere, and orbit around the sun. During these periods, glaciers slowly expanded from the polar regions and covered large parts of continents. The most recent Ice Age ended about 11,700 years ago, marking the beginning of the current warm period known as the Holocene epoch. Many prehistoric animals such as mammoths, saber-toothed cats, and giant sloths lived during the last Ice Age. Early humans also existed during this time and adapted to extremely cold environments by using tools, clothing, and fire. Studying Ice Ages helps scientists understand climate change and how natural environmental shifts have influenced the development of life on Earth.\n\nSubQuestion No: 62\nWhat is the main theme of the passage?",
+      "questionTextOdia": "",
+      "options": [
+        "The history of human inventions in nature",
+        "The effects of long periods of global cooling",
+        "The extinction of all prehistoric animals",
+        "The growth of modern civilizations"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 63,
+      "subject": "English",
+      "questionText": "Comprehension: Read the given passage carefully and answer the questions that follow.\nAn Ice Age refers to a long period in Earth's history when global temperatures dropped significantly, causing large areas of the planet to be covered with ice sheets and glaciers. Scientists believe that several Ice Ages have occurred over millions of years due to changes in Earth's climate, atmosphere, and orbit around the sun. During these periods, glaciers slowly expanded from the polar regions and covered large parts of continents. The most recent Ice Age ended about 11,700 years ago, marking the beginning of the current warm period known as the Holocene epoch. Many prehistoric animals such as mammoths, saber-toothed cats, and giant sloths lived during the last Ice Age. Early humans also existed during this time and adapted to extremely cold environments by using tools, clothing, and fire. Studying Ice Ages helps scientists understand climate change and how natural environmental shifts have influenced the development of life on Earth.\n\nSubQuestion No: 63\nAccording to the passage, which statement about the Ice Age is correct?",
+      "questionTextOdia": "",
+      "options": [
+        "The last Ice Age ended about 11,700 years ago.",
+        "Ice Age occurred only once in Earth's history.",
+        "Glaciers formed mainly in tropical regions.",
+        "Humans did not exist during the Ice Age."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 64,
+      "subject": "English",
+      "questionText": "Comprehension: Read the given passage carefully and answer the questions that follow.\nAn Ice Age refers to a long period in Earth's history when global temperatures dropped significantly, causing large areas of the planet to be covered with ice sheets and glaciers. Scientists believe that several Ice Ages have occurred over millions of years due to changes in Earth's climate, atmosphere, and orbit around the sun. During these periods, glaciers slowly expanded from the polar regions and covered large parts of continents. The most recent Ice Age ended about 11,700 years ago, marking the beginning of the current warm period known as the Holocene epoch. Many prehistoric animals such as mammoths, saber-toothed cats, and giant sloths lived during the last Ice Age. Early humans also existed during this time and adapted to extremely cold environments by using tools, clothing, and fire. Studying Ice Ages helps scientists understand climate change and how natural environmental shifts have influenced the development of life on Earth.\n\nSubQuestion No: 64\nWhich inference can be drawn from the passage?",
+      "questionTextOdia": "",
+      "options": [
+        "Humans were able to adapt to harsh climates.",
+        "Ice Ages permanently covered the planet with ice.",
+        "Climate changes have no effect on life on Earth.",
+        "Prehistoric animals survived without challenges."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 65,
+      "subject": "English",
+      "questionText": "Comprehension: Read the given passage carefully and answer the questions that follow.\nAn Ice Age refers to a long period in Earth's history when global temperatures dropped significantly, causing large areas of the planet to be covered with ice sheets and glaciers. Scientists believe that several Ice Ages have occurred over millions of years due to changes in Earth's climate, atmosphere, and orbit around the sun. During these periods, glaciers slowly expanded from the polar regions and covered large parts of continents. The most recent Ice Age ended about 11,700 years ago, marking the beginning of the current warm period known as the Holocene epoch. Many prehistoric animals such as mammoths, saber-toothed cats, and giant sloths lived during the last Ice Age. Early humans also existed during this time and adapted to extremely cold environments by using tools, clothing, and fire. Studying Ice Ages helps scientists understand climate change and how natural environmental shifts have influenced the development of life on Earth.\n\nSubQuestion No: 65\nWhich of the following words is the antonym of \"warm\"?",
+      "questionTextOdia": "",
+      "options": [
+        "Recent",
+        "Natural",
+        "Glacial",
+        "Global"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 66,
+      "subject": "Odia",
+      "questionText": "ନିମ୍ନରେ ଦିଆଯାଇଥିବା ବିକଳ୍ପ ମଧ୍ୟରୁ ଉପଯୁକ୍ତ ବିପରୀତ ଶବ୍ଦ ଚୟନ କରନ୍ତୁ\nନିରାଶା",
+      "questionTextOdia": "",
+      "options": [
+        "ଆକାଂକ୍ଷା",
+        "ନିଶ୍ଚଳ",
+        "ଆଶା",
+        "ନିଃଶବ୍ଦ"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 67,
+      "subject": "Odia",
+      "questionText": "“ଗାଭୀ” ର ତଦ୍ଭବ ଶବ୍ଦ କ'ଣ ହେବ?",
+      "questionTextOdia": "",
+      "options": [
+        "ଛେଳି",
+        "ଗଧ",
+        "ଘୋଡା",
+        "ଗାଈ"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 68,
+      "subject": "Odia",
+      "questionText": "ଦିଆଯାଇଥିବା ଇଂରାଜୀ ବାକ୍ୟକୁ ଓଡ଼ିଆରେ ଅନୁବାଦ କର।\nThe sun rises in the east and sets in west.",
+      "questionTextOdia": "",
+      "options": [
+        "ସୂର୍ଯ୍ୟ ପୂର୍ବ ଦିଗରେ ଉଦୟ ହୁଏ ଏବଂ ପଶ୍ଚିମ ଦିଗରେ ଅସ୍ତ ହୁଏ।",
+        "ସୂର୍ଯ୍ୟ ପୂର୍ବ ଦିଗରେ ଉଦୟ ହୁଏ ଏବଂ ପଶ୍ଚିମ ଦିଗରେ ଅସ୍ତ ହେବ।",
+        "ସୂର୍ଯ୍ୟ ପୂର୍ବ ଦିଗରେ ଉଦୟ ହେବ ଏବଂ ପଶ୍ଚିମ ଦିଗରେ ଅସ୍ତ ହେବ।",
+        "ସୂର୍ଯ୍ୟ ପୂର୍ବ ଦିଗରେ ଉଦୟ ହେଲା ଏବଂ ପଶ୍ଚିମ ଦିଗରେ ଅସ୍ତ ହେଲା।"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 69,
+      "subject": "Odia",
+      "questionText": "ଏବେ ସୁଲୁସୁଲିଆ ପବନ ______ ।",
+      "questionTextOdia": "",
+      "options": [
+        "ବହୁଥିଲା",
+        "ବହୁଛି",
+        "ଆସୁଛି",
+        "ଦଉଡୁଛି"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 70,
+      "subject": "Odia",
+      "questionText": "ଦିଆଯାଇଥିବା ଓଡ଼ିଆ ବାକ୍ୟର ସବୁଠାରୁ ଉପଯୁକ୍ତ ଇଂରାଜୀ ଅନୁବାଦ ବିକଳ୍ପ ବାଛନ୍ତୁ ।\nଚଳିତ ବର୍ଷ ଜଣେ ଗରିବ କୃଷକର ପୁଅ ଆଇଏଏସ ପାଇଲା।",
+      "questionTextOdia": "",
+      "options": [
+        "This year, son of a poor farmer is going to be an IAS.",
+        "This year, son of a poor farmer will get into IAS.",
+        "This year, son of a farmer have got into IAS.",
+        "This year, son of a poor farmer got into IAS."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 71,
+      "subject": "Odia",
+      "questionText": "ନିମ୍ନରେ ଦିଆଯାଇଥିବା ବିକଳ୍ପ ମଧ୍ୟରୁ ଉପଯୁକ୍ତ ବିପରୀତ ଶବ୍ଦ ଚୟନ କରନ୍ତୁ\nଓତ",
+      "questionTextOdia": "",
+      "options": [
+        "ଘାତ",
+        "ପ୍ରୋତ",
+        "ସହିତ",
+        "ନିହିତ"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 72,
+      "subject": "Odia",
+      "questionText": "ଛାତ୍ର ମାନେ ଆସନ୍ତା ସପ୍ତାହରେ ସେମାନଙ୍କର ପରୀକ୍ଷା ______ ।",
+      "questionTextOdia": "",
+      "options": [
+        "ଦେବେ",
+        "ଦେଲେ",
+        "ଦେଉଛନ୍ତି",
+        "ନେବେ"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 73,
+      "subject": "Odia",
+      "questionText": "ଆମେ ଭାରତର ସମ୍ବିଧାନ ବିଷୟରେ ସ୍କୁଲରେ ______ ।",
+      "questionTextOdia": "",
+      "options": [
+        "ଲେଖୁଲି",
+        "ପଢିଛୁ",
+        "ପଢିବି",
+        "ପଢିଛି"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 74,
+      "subject": "Odia",
+      "questionText": "କିଛି ଶବ୍ଦ ଭୁଲ ଲେଖା ହୋଇଥିବା ଏକ ବାକ୍ୟ ଦିଆଯାଇଛି। ବିକଳ୍ପ ଗୁଡିକରୁ ଗୋଟିଏ ବାଛନ୍ତୁ, ଯେଉଁଥିରେ କୌଣସି ବନାନ ତ୍ରୁଟି ନାହିଁ।\nପ୍ରତିବର୍ଷ ବହୁ ପର୍ଯ୍ୟଟକ କୋଣାର୍କ ମନ୍ଦିର ଦେଖୁବାକୁ ଓଡିଶା ଗସ୍ତ କରନ୍ତି।",
+      "questionTextOdia": "",
+      "options": [
+        "ପ୍ରତିବର୍ସ ବହୁ ପର୍ଯ୍ୟଟକ ଜୋଣାର୍କ ମନ୍ଦିର ଦେଖୁବାକୁ ଓଡିଶା ଗସ୍ର କରନ୍ତି।",
+        "ପ୍ରତୀବର୍ଷ ବହୁ ପର୍ଯ୍ୟଟକ କୋଣାର୍କ ମନ୍ଦୀର ଦେଖୁବାକୁ ଓଡିଶା ଗସ୍ତ କରନ୍ତି।",
+        "ପ୍ରତିବର୍ଷ ବହୁ ପର୍ଯ୍ୟଟକ କୋଣାର୍କ ମନ୍ଦିର ଦେଖୁବାକୁ ଓଡିଶା ଗସ୍ତ କରନ୍ତି।",
+        "ପ୍ରତିବର୍ଷ ବହୁ ପର୍ଯ୍ୟଟକ କୋଣାର୍କ ମନ୍ଦୀର ଦେଖୁବାକୁ ଓଡିସା ଗସ୍ତ କରନ୍ତି।"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 75,
+      "subject": "Odia",
+      "questionText": "ଦିଆଯାଇଥିବା ଓଡ଼ିଆ ବାକ୍ୟର ସବୁଠାରୁ ଉପଯୁକ୍ତ ଇଂରାଜୀ ଅନୁବାଦ ବିକଳ୍ପ ବାଛନ୍ତୁ ।\nଆମ ପଡୋଶୀଙ୍କ ସହ ଆମର ବହୁତ ଭଲ ସମ୍ପର୍କ ରହିଛି।",
+      "questionTextOdia": "",
+      "options": [
+        "We have very good relation with our neighbour.",
+        "We should have good relation with our neighbour.",
+        "We had good relation with our neighbor.",
+        "We will keep very good relation with our neighbour."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 76,
+      "subject": "Odia",
+      "questionText": "Comprehension: ନିମ୍ନ ଅନୁଚ୍ଛେଦଟିକୁ ପାଠ କରି ପ୍ରଦତ୍ତ ପ୍ରଶ୍ନଗୁଡ଼ିକର ଉତ୍ତର ଲେଖ।\nସମୟ ହେଉଛି ମଣିଷ ଜୀବନର ସବୁଠାରୁ ମୂଲ୍ୟବାନ ସମ୍ପଦ। ଏହା ନ ରୋକାଯାଏ, ନ ଫେରାଯାଏ। ଯେତେବେଳେ ସମୟ ହାରାଇଯାଏ, ତାହାକୁ କେହି ପୁନଃ ପାଇପାରେନି। ଯିଏ ସମୟର ମୂଲ୍ୟ ବୁଝେ, ସେ ସଫଳ ଓ ଶିଷ୍ଟ ଜୀବନ ଜୀବନ୍ତି।\nପ୍ରତିଦିନ ନିର୍ଦ୍ଧାରିତ ସମୟରେ କାମ କରିବା ଅଭ୍ୟାସ ମଣିଷକୁ ଶିଷ୍ଟ ଓ ସମୟନିଷ୍ଠ କରେ। ଛାତ୍ରମାନେ ଯଦି ସମୟକୁ ଭଲଭାବେ ବ୍ୟବହାର କରନ୍ତି, ତେବେ ସେମାନେ ଶିକ୍ଷାରେ ସଫଳ ହେବେ। ଜଣେ କୃଷକ ଯଦି ଠିକ ସମୟରେ ଚାଷ କରେ, ତାହାଲେ ଫସଲ ଭଲ ହୁଏ। ସେପରି ଜଣେ ବ୍ୟବସାୟୀ ଯଦି ନିର୍ଦ୍ଧାରିତ ସମୟରେ କାମ ସମ୍ପନ୍ନ କରେ, ତେବେ ସେ ବିଶ୍ବାସ ଓ ସଫଳତା ଲାଭ କରେ।\nସମୟ ଅନୁସାରେ କାମ କରିବା ମାନେ ଜୀବନରେ ଶୃଙ୍ଖଳା ଓ ଉନ୍ନତି ଆଣିବା। ଯିଏ ସମୟକୁ ଅବହେଳା କରେ, ସେ ଦୁଃଖ ଓ ବିଫଳତାରେ ପଡ଼େ। ତେଣୁ ପ୍ରତ୍ୟେକ ମଣିଷଙ୍କୁ ସମୟର ମୂଲ୍ୟ ବୁଝି ତାହାକୁ ସଠିକ ଭାବରେ ବ୍ୟବହାର କରିବା ଉଚିତ।\n\nSubQuestion No: 76\nଅନୁଚ୍ଛେଦର ଗଢଣ ଚିହ୍ନଟ କର।",
+      "questionTextOdia": "",
+      "options": [
+        "ବର୍ଣ୍ଣନାତ୍ମକ",
+        "ବିବେଚନାମୂଳକ",
+        "ଆଲୋଚନାତ୍ମକ",
+        "ଘଟଣାମୂଳକ"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 77,
+      "subject": "Odia",
+      "questionText": "Comprehension: ନିମ୍ନ ଅନୁଚ୍ଛେଦଟିକୁ ପାଠ କରି ପ୍ରଦତ୍ତ ପ୍ରଶ୍ନଗୁଡ଼ିକର ଉତ୍ତର ଲେଖ।\nସମୟ ହେଉଛି ମଣିଷ ଜୀବନର ସବୁଠାରୁ ମୂଲ୍ୟବାନ ସମ୍ପଦ। ଏହା ନ ରୋକାଯାଏ, ନ ଫେରାଯାଏ। ଯେତେବେଳେ ସମୟ ହାରାଇଯାଏ, ତାହାକୁ କେହି ପୁନଃ ପାଇପାରେନି। ଯିଏ ସମୟର ମୂଲ୍ୟ ବୁଝେ, ସେ ସଫଳ ଓ ଶିଷ୍ଟ ଜୀବନ ଜୀବନ୍ତି।\nପ୍ରତିଦିନ ନିର୍ଦ୍ଧାରିତ ସମୟରେ କାମ କରିବା ଅଭ୍ୟାସ ମଣିଷକୁ ଶିଷ୍ଟ ଓ ସମୟନିଷ୍ଠ କରେ। ଛାତ୍ରମାନେ ଯଦି ସମୟକୁ ଭଲଭାବେ ବ୍ୟବହାର କରନ୍ତି, ତେବେ ସେମାନେ ଶିକ୍ଷାରେ ସଫଳ ହେବେ। ଜଣେ କୃଷକ ଯଦି ଠିକ ସମୟରେ ଚାଷ କରେ, ତାହାଲେ ଫସଲ ଭଲ ହୁଏ। ସେପରି ଜଣେ ବ୍ୟବସାୟୀ ଯଦି ନିର୍ଦ୍ଧାରିତ ସମୟରେ କାମ ସମ୍ପନ୍ନ କରେ, ତେବେ ସେ ବିଶ୍ବାସ ଓ ସଫଳତା ଲାଭ କରେ।\nସମୟ ଅନୁସାରେ କାମ କରିବା ମାନେ ଜୀବନରେ ଶୃଙ୍ଖଳା ଓ ଉନ୍ନତି ଆଣିବା। ଯିଏ ସମୟକୁ ଅବହେଳା କରେ, ସେ ଦୁଃଖ ଓ ବିଫଳତାରେ ପଡ଼େ। ତେଣୁ ପ୍ରତ୍ୟେକ ମଣିଷଙ୍କୁ ସମୟର ମୂଲ୍ୟ ବୁଝି ତାହାକୁ ସଠିକ ଭାବରେ ବ୍ୟବହାର କରିବା ଉଚିତ।\n\nSubQuestion No: 77\nଅନୁଚ୍ଛେଦରୁ ନିଆଯାଇଥିବା ଉଦାହରଣଗୁଡ଼ିକୁ ଚିହ୍ନଟ କର।",
+      "questionTextOdia": "",
+      "options": [
+        "ଛାତ୍ର, କୃଷକ ଓ ବ୍ୟବସାୟୀଙ୍କ ଉଦାହରଣ",
+        "ପ୍ରାଣୀ ଓ ଗଛପାଲା ଉଦାହରଣ",
+        "ସଂଗୀତ ଓ ନୃତ୍ୟ ଉଦାହରଣ",
+        "ଦେଶ ଓ ନଗର ଉଦାହରଣ"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 78,
+      "subject": "Odia",
+      "questionText": "Comprehension: ନିମ୍ନ ଅନୁଚ୍ଛେଦଟିକୁ ପାଠ କରି ପ୍ରଦତ୍ତ ପ୍ରଶ୍ନଗୁଡ଼ିକର ଉତ୍ତର ଲେଖ।\nସମୟ ହେଉଛି ମଣିଷ ଜୀବନର ସବୁଠାରୁ ମୂଲ୍ୟବାନ ସମ୍ପଦ। ଏହା ନ ରୋକାଯାଏ, ନ ଫେରାଯାଏ। ଯେତେବେଳେ ସମୟ ହାରାଇଯାଏ, ତାହାକୁ କେହି ପୁନଃ ପାଇପାରେନି। ଯିଏ ସମୟର ମୂଲ୍ୟ ବୁଝେ, ସେ ସଫଳ ଓ ଶିଷ୍ଟ ଜୀବନ ଜୀବନ୍ତି।\nପ୍ରତିଦିନ ନିର୍ଦ୍ଧାରିତ ସମୟରେ କାମ କରିବା ଅଭ୍ୟାସ ମଣିଷକୁ ଶିଷ୍ଟ ଓ ସମୟନିଷ୍ଠ କରେ। ଛାତ୍ରମାନେ ଯଦି ସମୟକୁ ଭଲଭାବେ ବ୍ୟବହାର କରନ୍ତି, ତେବେ ସେମାନେ ଶିକ୍ଷାରେ ସଫଳ ହେବେ। ଜଣେ କୃଷକ ଯଦି ଠିକ ସମୟରେ ଚାଷ କରେ, ତାହାଲେ ଫସଲ ଭଲ ହୁଏ। ସେପରି ଜଣେ ବ୍ୟବସାୟୀ ଯଦି ନିର୍ଦ୍ଧାରିତ ସମୟରେ କାମ ସମ୍ପନ୍ନ କରେ, ତେବେ ସେ ବିଶ୍ବାସ ଓ ସଫଳତା ଲାଭ କରେ।\nସମୟ ଅନୁସାରେ କାମ କରିବା ମାନେ ଜୀବନରେ ଶୃଙ୍ଖଳା ଓ ଉନ୍ନତି ଆଣିବା। ଯିଏ ସମୟକୁ ଅବହେଳା କରେ, ସେ ଦୁଃଖ ଓ ବିଫଳତାରେ ପଡ଼େ। ତେଣୁ ପ୍ରତ୍ୟେକ ମଣିଷଙ୍କୁ ସମୟର ମୂଲ୍ୟ ବୁଝି ତାହାକୁ ସଠିକ ଭାବରେ ବ୍ୟବହାର କରିବା ଉଚିତ।\n\nSubQuestion No: 78\nବାସ୍ତବ ଜୀବନ ପରିସ୍ଥିତି ସହିତ ସବୁଠାରୁ ଉପଯୁକ୍ତ ସଂଯୋଗ କୋଣସିଟି?",
+      "questionTextOdia": "",
+      "options": [
+        "ସମୟ ଅନୁସାରେ କାମ କଲେ ଜୀବନ ଉନ୍ନତ ହୁଏ।",
+        "ସମୟ ଆସିଲେ ଖାଇବା ଉଚିତ ନୁହେଁ।",
+        "ସମୟ ଅନୁସାରେ ଖେଳିବା ଅସୁବିଧା।",
+        "ସମୟ ନଷ୍ଟ କରିବା ଭଲ କାମ।"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 79,
+      "subject": "Odia",
+      "questionText": "Comprehension: ନିମ୍ନ ଅନୁଚ୍ଛେଦଟିକୁ ପାଠ କରି ପ୍ରଦତ୍ତ ପ୍ରଶ୍ନଗୁଡ଼ିକର ଉତ୍ତର ଲେଖ।\nସମୟ ହେଉଛି ମଣିଷ ଜୀବନର ସବୁଠାରୁ ମୂଲ୍ୟବାନ ସମ୍ପଦ। ଏହା ନ ରୋକାଯାଏ, ନ ଫେରାଯାଏ। ଯେତେବେଳେ ସମୟ ହାରାଇଯାଏ, ତାହାକୁ କେହି ପୁନଃ ପାଇପାରେନି। ଯିଏ ସମୟର ମୂଲ୍ୟ ବୁଝେ, ସେ ସଫଳ ଓ ଶିଷ୍ଟ ଜୀବନ ଜୀବନ୍ତି।\nପ୍ରତିଦିନ ନିର୍ଦ୍ଧାରିତ ସମୟରେ କାମ କରିବା ଅଭ୍ୟାସ ମଣିଷକୁ ଶିଷ୍ଟ ଓ ସମୟନିଷ୍ଠ କରେ। ଛାତ୍ରମାନେ ଯଦି ସମୟକୁ ଭଲଭାବେ ବ୍ୟବହାର କରନ୍ତି, ତେବେ ସେମାନେ ଶିକ୍ଷାରେ ସଫଳ ହେବେ। ଜଣେ କୃଷକ ଯଦି ଠିକ ସମୟରେ ଚାଷ କରେ, ତାହାଲେ ଫସଲ ଭଲ ହୁଏ। ସେପରି ଜଣେ ବ୍ୟବସାୟୀ ଯଦି ନିର୍ଦ୍ଧାରିତ ସମୟରେ କାମ ସମ୍ପନ୍ନ କରେ, ତେବେ ସେ ବିଶ୍ବାସ ଓ ସଫଳତା ଲାଭ କରେ।\nସମୟ ଅନୁସାରେ କାମ କରିବା ମାନେ ଜୀବନରେ ଶୃଙ୍ଖଳା ଓ ଉନ୍ନତି ଆଣିବା। ଯିଏ ସମୟକୁ ଅବହେଳା କରେ, ସେ ଦୁଃଖ ଓ ବିଫଳତାରେ ପଡ଼େ। ତେଣୁ ପ୍ରତ୍ୟେକ ମଣିଷଙ୍କୁ ସମୟର ମୂଲ୍ୟ ବୁଝି ତାହାକୁ ସଠିକ ଭାବରେ ବ୍ୟବହାର କରିବା ଉଚିତ।\n\nSubQuestion No: 79\nବିପରୀତ ଶବ୍ଦ (Antonym) ଚିହ୍ନଟ କର।\n“ସଫଳତା”",
+      "questionTextOdia": "",
+      "options": [
+        "ଅସଫଳତା",
+        "ପ୍ରୟାସ",
+        "ଲକ୍ଷ୍ୟ",
+        "ଉନ୍ନତି"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 80,
+      "subject": "Odia",
+      "questionText": "Comprehension: ନିମ୍ନ ଅନୁଚ୍ଛେଦଟିକୁ ପାଠ କରି ପ୍ରଦତ୍ତ ପ୍ରଶ୍ନଗୁଡ଼ିକର ଉତ୍ତର ଲେଖ।\nସମୟ ହେଉଛି ମଣିଷ ଜୀବନର ସବୁଠାରୁ ମୂଲ୍ୟବାନ ସମ୍ପଦ। ଏହା ନ ରୋକାଯାଏ, ନ ଫେରାଯାଏ। ଯେତେବେଳେ ସମୟ ହାରାଇଯାଏ, ତାହାକୁ କେହି ପୁନଃ ପାଇପାରେନି। ଯିଏ ସମୟର ମୂଲ୍ୟ ବୁଝେ, ସେ ସଫଳ ଓ ଶିଷ୍ଟ ଜୀବନ ଜୀବନ୍ତି।\nପ୍ରତିଦିନ ନିର୍ଦ୍ଧାରିତ ସମୟରେ କାମ କରିବା ଅଭ୍ୟାସ ମଣିଷକୁ ଶିଷ୍ଟ ଓ ସମୟନିଷ୍ଠ କରେ। ଛାତ୍ରମାନେ ଯଦି ସମୟକୁ ଭଲଭାବେ ବ୍ୟବହାର କରନ୍ତି, ତେବେ ସେମାନେ ଶିକ୍ଷାରେ ସଫଳ ହେବେ। ଜଣେ କୃଷକ ଯଦି ଠିକ ସମୟରେ ଚାଷ କରେ, ତାହାଲେ ଫସଲ ଭଲ ହୁଏ। ସେପରି ଜଣେ ବ୍ୟବସାୟୀ ଯଦି ନିର୍ଦ୍ଧାରିତ ସମୟରେ କାମ ସମ୍ପନ୍ନ କରେ, ତେବେ ସେ ବିଶ୍ବାସ ଓ ସଫଳତା ଲାଭ କରେ।\nସମୟ ଅନୁସାରେ କାମ କରିବା ମାନେ ଜୀବନରେ ଶୃଙ୍ଖଳା ଓ ଉନ୍ନତି ଆଣିବା। ଯିଏ ସମୟକୁ ଅବହେଳା କରେ, ସେ ଦୁଃଖ ଓ ବିଫଳତାରେ ପଡ଼େ। ତେଣୁ ପ୍ରତ୍ୟେକ ମଣିଷଙ୍କୁ ସମୟର ମୂଲ୍ୟ ବୁଝି ତାହାକୁ ସଠିକ ଭାବରେ ବ୍ୟବହାର କରିବା ଉଚିତ।\n\nSubQuestion No: 80\nଶବ୍ଦାର୍ଥ ଚିହ୍ନଟ କର:-“ଶିଷ୍ଟ”",
+      "questionTextOdia": "",
+      "options": [
+        "ନିୟମିତ ଓ ଶିକ୍ଷିତ",
+        "ଅଳସ",
+        "ଅବିଦ୍ୟା",
+        "ଅନିୟମିତ"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 81,
+      "subject": "Computer",
+      "questionText": "If you use the Ribbon command Home -> Cut (or Ctrl + X) to remove a block of text, then immediately without pasting, choose to open a new document and paste (Ctrl + V), which of the following is true?",
+      "questionTextOdia": "",
+      "options": [
+        "The text remains in the clipboard and therefore can be pasted into the new document, even though it has been removed from the original.",
+        "You can only paste into the same document; cross-document paste won't work.",
+        "The Cut command copies the text-not actually removing it from the source.",
+        "The text disappears completely unless you save the original document first."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 82,
+      "subject": "Computer",
+      "questionText": "Why is regular software updating important for security?",
+      "questionTextOdia": "",
+      "options": [
+        "It removes all user data",
+        "It prevents hackers from exploiting known vulnerabilities",
+        "It adds unnecessary new features",
+        "It makes software slower"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 83,
+      "subject": "Computer",
+      "questionText": "Which of the following best describes the difference between application security and information (data) security?",
+      "questionTextOdia": "",
+      "options": [
+        "Information security only means using strong passwords; application security means using firewalls.",
+        "Application security focuses on securing hardware; information security focuses only on the operating system.",
+        "They are identical — there is no difference.",
+        "Application security protects software code and runtime behavior of applications; information security focuses on confidentiality, integrity and availability of the data those applications process."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 84,
+      "subject": "Computer",
+      "questionText": "The first generation of computers used:",
+      "questionTextOdia": "",
+      "options": [
+        "Vacuum tubes",
+        "Transistors",
+        "Integrated circuits",
+        "Microprocessors"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 85,
+      "subject": "Computer",
+      "questionText": "What is the purpose of the Search feature in Outlook?",
+      "questionTextOdia": "",
+      "options": [
+        "To create folders",
+        "To set up email rules",
+        "To format emails",
+        "To quickly find emails, contacts, or events"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 86,
+      "subject": "Computer",
+      "questionText": "A WAN connects:",
+      "questionTextOdia": "",
+      "options": [
+        "Two or more LANs across large areas",
+        "Devices in a single building",
+        "Computers within a single office",
+        "Only mobile phones"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 87,
+      "subject": "Computer",
+      "questionText": "Which of the following is true in MS Excel 365 when sorting a column that contains formulas?",
+      "questionTextOdia": "",
+      "options": [
+        "Excel sorts based on the displayed value",
+        "Excel converts formulas to values after sorting",
+        "Excel ignores formula cells",
+        "Excel sorts based on formula syntax"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 88,
+      "subject": "Computer",
+      "questionText": "Which key opens the Help pane in Word for Microsoft 365 on Windows?",
+      "questionTextOdia": "",
+      "options": [
+        "F1",
+        "F2",
+        "F4",
+        "F3"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 89,
+      "subject": "Computer",
+      "questionText": "After opening MS Excel 2021, you can find the Blank Workbook option under:",
+      "questionTextOdia": "",
+      "options": [
+        "File -> New",
+        "Insert tab",
+        "Home tab",
+        "Data"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 90,
+      "subject": "Computer",
+      "questionText": "In Microsoft Word 2021, which feature is used to control how text flows around an image or other object to improve the document's layout?",
+      "questionTextOdia": "",
+      "options": [
+        "Effects",
+        "Styles",
+        "Wrap Text",
+        "Emphasis"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 91,
+      "subject": "Computer",
+      "questionText": "Which of the following statements about Google Docs is true?",
+      "questionTextOdia": "",
+      "options": [
+        "It can be used only offline",
+        "It automatically saves documents in the cloud while typing",
+        "It requires installation of additional software",
+        "It cannot be shared with others"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 92,
+      "subject": "Computer",
+      "questionText": "In most CPU architectures, which register primarily interfaces with the Arithmetic Logic Unit (ALU) to temporarily hold operands and store computation results?",
+      "questionTextOdia": "",
+      "options": [
+        "Instruction Register",
+        "Program Counter",
+        "Stack Pointer",
+        "Accumulator"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 93,
+      "subject": "Computer",
+      "questionText": "Which technology characterized the third generation of computers?",
+      "questionTextOdia": "",
+      "options": [
+        "Integrated Circuits",
+        "Microprocessors",
+        "Vacuum Tubes",
+        "Transistors"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 94,
+      "subject": "Computer",
+      "questionText": "Which specific keyboard combination is used in most operating systems, such as Windows, to quickly switch the focus and navigate between the different application windows or programs that are currently open and running?",
+      "questionTextOdia": "",
+      "options": [
+        "Alt + Tab",
+        "Ctrl + Ins",
+        "Shift + Delete",
+        "F11 (Function Key)"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 95,
+      "subject": "Computer",
+      "questionText": "When Microsoft Excel 2021 is launched and a new file is created, what name does it display by default for the worksheet?",
+      "questionTextOdia": "",
+      "options": [
+        "Book1",
+        "Excel2021",
+        "Workbook0",
+        "Sheet1"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 96,
+      "subject": "Computer",
+      "questionText": "In MS PowerPoint, a professor wants to duplicate Slide 7 using only the keyboard. Which shortcut should he use?",
+      "questionTextOdia": "",
+      "options": [
+        "Ctrl + N",
+        "Shift + D",
+        "Ctrl + M",
+        "Ctrl + D"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 97,
+      "subject": "Computer",
+      "questionText": "What is the full form of UPI, and which organization developed and operates the UPI system in India?",
+      "questionTextOdia": "",
+      "options": [
+        "Unified Processing Interface; Ministry of Finance",
+        "Universal Payment Identification; Reserve Bank of India (RBI)",
+        "Unique Payment Integration; State Bank of India (SBI)",
+        "Unified Payments Interface; National Payments Corporation of India (NPCI)"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 98,
+      "subject": "Computer",
+      "questionText": "Which MS PowerPoint tab contains the commands to modify a slide's transition effect?",
+      "questionTextOdia": "",
+      "options": [
+        "Animations",
+        "Home",
+        "Transitions",
+        "Design"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 99,
+      "subject": "Computer",
+      "questionText": "To ensure compatibility with MS Excel 2003 or earlier, which format should be selected in Save As?",
+      "questionTextOdia": "",
+      "options": [
+        "Excel Template (.xltx)",
+        "Excel Binary Workbook (.xlsb)",
+        "Excel Workbook (.xlsx)",
+        "Excel 97-2003 Workbook (.xls)"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 100,
+      "subject": "Computer",
+      "questionText": "Which desktop element acts as a temporary storage for deleted files until you permanently empty them?",
+      "questionTextOdia": "",
+      "options": [
+        "Control Panel",
+        "OneDrive",
+        "Recycle Bin",
+        "This PC"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    }
+  ]
+}
