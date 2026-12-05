@@ -1,0 +1,1312 @@
+{
+  "id": "osssc_fg_forester_ec_18_04_2026_shift2",
+  "title": "OSSSC Forest Guard, Forester, Excise Constable 2025-26 (18-April-2026 - 2nd Shift)",
+  "categoryId": "pyq_osssc",
+  "examDate": "18/04/2026",
+  "shift": "2nd Shift",
+  "testTime": "12:30 PM - 2:00 PM",
+  "durationMinutes": 90,
+  "totalQuestions": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "section": "Mathematics",
+      "question": "Find the mean proportional between 3.2 and 9.8.",
+      "options": {
+        "A": "3.4",
+        "B": "5.6",
+        "C": "6.4",
+        "D": "4.6"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 2,
+      "section": "Mathematics",
+      "question": "A shopkeeper purchased a washing machine for ₹25,000. He marked up the price of washing machine and sold it after allowing a discount of 12% on its marked price. If he gained 10%, then what is the marked price of washing machine?",
+      "options": {
+        "A": "₹31,250",
+        "B": "₹31,210",
+        "C": "₹31,260",
+        "D": "₹31,240"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 3,
+      "section": "Mathematics",
+      "question": "Midhun and Bhagya travel the same distance at the speeds of 4 km/hr and 7 km/hr, respectively. If Midhun takes 45 minutes more than Bhagya, find the distance travelled by each (in km).",
+      "options": {
+        "A": "7.5",
+        "B": "8.5",
+        "C": "8",
+        "D": "7"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 4,
+      "section": "Mathematics",
+      "question": "What is the fourth proportional of the algebraic expressions (a - b), (a + b) and (a - b)?",
+      "options": {
+        "A": "(a - b)",
+        "B": "(a + b)²",
+        "C": "a² + b²",
+        "D": "a² - b²"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 5,
+      "section": "Mathematics",
+      "question": "A and B together complete a piece of work in 6 days. If A alone can do it in 9 days, then B alone can do it in ____ days.",
+      "options": {
+        "A": "18",
+        "B": "20",
+        "C": "19",
+        "D": "17"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 6,
+      "section": "Mathematics",
+      "question": "A invested ₹72,000 in a business. After a few months, B joined with an investment of ₹96,000. At the end of the year, the total profit was divided between them in the ratio 3 : 2. After how many months did B join?",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "6",
+        "D": "5"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 7,
+      "section": "Mathematics",
+      "question": "Arun's monthly income is ₹18,000. He spends ₹9,000 on household expenses, ₹3,000 on transport, and saves the rest. Next month, if he wants to increase his savings by ₹1,000, then by how much per cent does Arun have to reduce his expenses?",
+      "options": {
+        "A": "7 2/3%",
+        "B": "7 1/3%",
+        "C": "8 1/3%",
+        "D": "8 2/3%"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 8,
+      "section": "Mathematics",
+      "question": "Baban has two grandsons Rakesh and Shivam. 15-year-old Rakesh gets some money from Baban's wealth and 16-year-old Shivam gets rest of the money. But Rakesh and Shivam will get money only when they turn 25 years old. Till then the money is in a bank getting interest at rate 8% compounded annually. When both turn 25, they receive the same amount. How much had Baban given Shivam (in ₹) initially, if total money with Baban was ₹24,700?",
+      "options": {
+        "A": "11,875",
+        "B": "12,825",
+        "C": "13,175",
+        "D": "11,625"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 9,
+      "section": "Mathematics",
+      "question": "If one-fifth of one-third of a number is 21, then find four-fifteenth of that number.",
+      "options": {
+        "A": "34",
+        "B": "84",
+        "C": "72",
+        "D": "314"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 10,
+      "section": "Mathematics",
+      "question": "96% of the population of a village is 23,880. The total population of the village is:",
+      "options": {
+        "A": "26,515",
+        "B": "33,131",
+        "C": "24,875",
+        "D": "25,811"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 11,
+      "section": "Mathematics",
+      "question": "The average runs scored by a batsman in 21 matches is 45 runs. In the next 15 matches, the batsman scored an average of 13 runs. Find his average (in runs, rounded off to two decimals) in all the 36 matches.",
+      "options": {
+        "A": "33.67",
+        "B": "32.67",
+        "C": "30.67",
+        "D": "31.67"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 12,
+      "section": "Mathematics",
+      "question": "A car travels from A to B at a speed of 46 km/h, and travels back from B to A at a speed of 54 km/h. What is the average speed of the car?",
+      "options": {
+        "A": "48.24 km/h",
+        "B": "51.20 km/h",
+        "C": "47.14 km/h",
+        "D": "49.68 km/h"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 13,
+      "section": "Mathematics",
+      "question": "AB = 8 cm and CD = 6 cm are two parallel chords on the same side of the centre of a circle. If the distance between these chords is 1 cm, then the radius (in cm) of the circle is:",
+      "options": {
+        "A": "14",
+        "B": "7",
+        "C": "5",
+        "D": "13"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 14,
+      "section": "Mathematics",
+      "question": "The average of 10 numbers is 15. The average of 8 of these numbers is 16. The average of the remaining two numbers is:",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "13"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 15,
+      "section": "Mathematics",
+      "question": "A cylindrical tank having an internal radius 28 m, contains water up to the depth of 20 m. What is the total area (in m²) of the wet surface? (Take π = 22/7)",
+      "options": {
+        "A": "5984",
+        "B": "4984",
+        "C": "5584",
+        "D": "6984"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 16,
+      "section": "Mathematics",
+      "question": "What is the median of the following observations: 12, 17, 13, 18, 25, 21, and 19?",
+      "options": {
+        "A": "18",
+        "B": "17",
+        "C": "21",
+        "D": "17.5"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 17,
+      "section": "Mathematics",
+      "question": "If a manufacturer sells a table to a wholesaler at a gain of 4%, the wholesaler then sells it to a retailer at a gain of 20%, and finally the retailer sells it to the customer at a gain of 25%, determine the manufacturing cost price (in ₹) of the table given that its final retail price is ₹68,640.",
+      "options": {
+        "A": "52,800",
+        "B": "46,200",
+        "C": "55,000",
+        "D": "44,000"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 18,
+      "section": "Mathematics",
+      "question": "When a number is divided by 27, the remainder is 11. What will be the remainder when the number is divided by 9?",
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "3",
+        "D": "1"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 19,
+      "section": "Mathematics",
+      "question": "Simplify: {(12/27) ÷ (12/5)} ÷ (3/13 × 26/9 + 3/9) + 5/9 ÷ 27/12 of 12/9",
+      "options": {
+        "A": "14/25",
+        "B": "10/27",
+        "C": "13/19",
+        "D": "2/26"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 20,
+      "section": "Mathematics",
+      "question": "Three pipes A, B, and C can fill a cistern in 8 hours. After working together for 3 hours, C is closed and A and B fill the cistern in 10 hours, then the time in which the cistern can be filled by the pipe C is",
+      "options": {
+        "A": "6 hours",
+        "B": "8 hours",
+        "C": "16 hours",
+        "D": "12 hours"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 21,
+      "section": "General Studies",
+      "question": "The dense forests of Khasi and Jaintia Hills in Meghalaya are classified as which forest type?",
+      "options": {
+        "A": "Alpine forest",
+        "B": "Mangrove forest",
+        "C": "Tropical evergreen forest",
+        "D": "Dry deciduous forest"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 22,
+      "section": "General Studies",
+      "question": "Directive Principles of State Policy are enumerated in Part IV of Constitution under which Articles?",
+      "options": {
+        "A": "51-60",
+        "B": "36-51",
+        "C": "12-35",
+        "D": "14-32"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 23,
+      "section": "General Studies",
+      "question": "Who received the Odisha Chief Minister's Wildlife Conservation Award-2025 for lifelong work on orchids?",
+      "options": {
+        "A": "Prafulla H. Das",
+        "B": "Sarat Chandra Mishra",
+        "C": "Ajit Pattnaik",
+        "D": "Satya Narayan Mishra"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 24,
+      "section": "General Studies",
+      "question": "According to the Census of India 2011, a 94% literacy rate was recorded in which of the following States/Union Territories?",
+      "options": {
+        "A": "Manipur",
+        "B": "Kerala",
+        "C": "Chandigarh",
+        "D": "Lakshadweep"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 25,
+      "section": "General Studies",
+      "question": "Which major Indian social welfare legislation was replaced by the Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission Act, 2025, to address rural employment and livelihood?",
+      "options": {
+        "A": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)",
+        "B": "National Rural Livelihood Mission (NRLM)",
+        "C": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+        "D": "Child Labour (Prohibition and Regulation) Act"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 26,
+      "section": "General Studies",
+      "question": "Which among the following best defines 'Swadeshi' as per extremist ideology?",
+      "options": {
+        "A": "Using only handloom products",
+        "B": "Boycotting foreign goods and promoting Indian goods",
+        "C": "Producing goods in India for export only",
+        "D": "Boycotting Indian goods"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 27,
+      "section": "General Studies",
+      "question": "Which of the following are formed as a result of a neutralization reaction?",
+      "options": {
+        "A": "Acid and water",
+        "B": "Acid and base",
+        "C": "Salt and oxygen",
+        "D": "Salt and water"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 28,
+      "section": "General Studies",
+      "question": "During the free fall of an object (ignoring air resistance), what happens to its gravitational potential energy?",
+      "options": {
+        "A": "It decreases without affecting the kinetic energy",
+        "B": "It decreases and is converted into an equal amount of kinetic energy",
+        "C": "It increases as the object accelerates downward",
+        "D": "It remains constant throughout the fall"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 29,
+      "section": "General Studies",
+      "question": "Which of the following rivers in Andhra Pradesh is joined by the Kolab River after it flows from the Sinkaram Hills in Odisha?",
+      "options": {
+        "A": "Mahanadi River",
+        "B": "Godavari River",
+        "C": "Brahmani River",
+        "D": "Indravati River"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 30,
+      "section": "General Studies",
+      "question": "Which of the following reports first popularised the concept of sustainable development?",
+      "options": {
+        "A": "Rio Earth Summit Report",
+        "B": "Brundtland Report",
+        "C": "Club of Rome Report",
+        "D": "Kyoto Protocol"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 31,
+      "section": "General Studies",
+      "question": "Which Gram Panchayat from Odisha received a Jury Award in the \"National Awards for e-Governance (NAeG) 2025\" held on 22 September 2025?",
+      "options": {
+        "A": "Palsana Gram Panchayat",
+        "B": "Suakati Gram Panchayat",
+        "C": "West Majlishpur Gram Panchayat",
+        "D": "Rohini Gram Panchayat"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 32,
+      "section": "General Studies",
+      "question": "What enterprise did Madhusudan Das, a notable figure who championed industrialization in the region, establish in 1897?",
+      "options": {
+        "A": "Utkal Steel House",
+        "B": "Odisha Handloom Emporium",
+        "C": "Odisha Art Ware Works",
+        "D": "Co-operative Store"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 33,
+      "section": "General Studies",
+      "question": "The world's tundra regions occur mainly:",
+      "options": {
+        "A": "In tropical regions",
+        "B": "Near the poles and at high altitudes",
+        "C": "In temperate coastal areas",
+        "D": "Near the equator"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 34,
+      "section": "General Studies",
+      "question": "Who started the social revolution in Andhra by establishing the widow remarriage association?",
+      "options": {
+        "A": "Chembeti Sridharalu Naidu",
+        "B": "Veeresalingam Pantulu",
+        "C": "Iyodhee Pandithar",
+        "D": "Erode Venkatappa Ramasamy"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 35,
+      "section": "General Studies",
+      "question": "Which of the following best describes the objective of the PM Gati Shakti National Master Plan?",
+      "options": {
+        "A": "It focuses exclusively on road transport development.",
+        "B": "It promotes isolated planning by individual ministries.",
+        "C": "It enables integrated and coordinated infrastructure planning.",
+        "D": "It delays project implementation across sectors."
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 36,
+      "section": "General Studies",
+      "question": "In which of the following years was the Communal Award, providing separate electorates for Muslims, Sikhs, and Indian Christians, declared by Ramsay MacDonald?",
+      "options": {
+        "A": "1932",
+        "B": "1930",
+        "C": "1935",
+        "D": "1928"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 37,
+      "section": "General Studies",
+      "question": "What property of the plasma membrane controls material movement into and out of the cell?",
+      "options": {
+        "A": "Complete permeability",
+        "B": "Structural rigidity",
+        "C": "Presence of DNA",
+        "D": "Selective permeability"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 38,
+      "section": "General Studies",
+      "question": "In January 2026, DRDO successfully tested MPATGM, a missile with top-attack and fire-and-forget capability. What is the full form of MPATGM?",
+      "options": {
+        "A": "Man Portable Anti-Tank Guided Missile",
+        "B": "Multi-Purpose Anti-Tank Guided Missile",
+        "C": "Medium Precision Anti-Tank Guided Missile",
+        "D": "Modular Platform Anti-Tank Guided Missile"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 39,
+      "section": "General Studies",
+      "question": "The Jataka tales, which narrate the previous births of the Buddha, are part of which Buddhist text?",
+      "options": {
+        "A": "Dhammapada",
+        "B": "Abhidhamma Pitaka",
+        "C": "Vinaya Pitaka",
+        "D": "Sutta Pitaka"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 40,
+      "section": "General Studies",
+      "question": "The Parliament has passed the Transgender Persons (Protection of Rights) Amendment Bill, 2026, which deals with",
+      "options": {
+        "A": "Transgender reservation in private companies with additional benefits",
+        "B": "Transgender representation in local sports committees and private gyms",
+        "C": "Transgender awareness campaigns under the Ministry of Health",
+        "D": "Legal recognition of gender identity and rights of transgender persons"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 41,
+      "section": "General Studies",
+      "question": "In which financial year was the Gopabandhu Gramin Yojana inaugurated by the Government of Odisha?",
+      "options": {
+        "A": "2010-11",
+        "B": "2006-07",
+        "C": "2004-05",
+        "D": "2008-09"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 42,
+      "section": "General Studies",
+      "question": "Identify the correctly matched pair of musician with instrument from the following.",
+      "options": {
+        "A": "Shiv Kumar Sharma - Santoor",
+        "B": "Bismillah Khan - Sarod",
+        "C": "L. Subramaniam - Veena",
+        "D": "Hariprasad Chaurasia - Shehnai"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 43,
+      "section": "General Studies",
+      "question": "On 1 October, which international observance is marked by the United Nations?",
+      "options": {
+        "A": "World Teachers' Day",
+        "B": "International Day of Older Persons",
+        "C": "International Day of Non-Violence",
+        "D": "World Mental Health Day"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 44,
+      "section": "General Studies",
+      "question": "The 'Biju Gaon Gadi Yojana' (BGGY), launched by the Odisha Government, is primarily aimed at developing the transport system in:",
+      "options": {
+        "A": "Industrial Corridors",
+        "B": "Coastal Regions",
+        "C": "Metropolitan Areas",
+        "D": "Rural Areas"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 45,
+      "section": "General Studies",
+      "question": "Which of the following statements is correct about the Chairman and Members of UPSC?",
+      "options": {
+        "A": "The Chairman and members of the Commission hold office for a term of six years or until they attain the age of 62 years.",
+        "B": "The only ground for removal mentioned in the Constitution of India is misbehaviour and incapacity.",
+        "C": "The Chairman of UPSC is eligible for second term to that office.",
+        "D": "The entire expenses of the chairman and members of the UPSC are charged on the Consolidated Fund of India."
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 46,
+      "section": "English",
+      "question": "Rearrange the following segments to form a coherent sentence. The first segment is fixed.\n1. The ferocious dog barked\nA. girl playing in the garden,\nB. suffering minor injuries\nC. causing her to stumble and\nD. loudly, frightening the small\nE. fall to the ground,",
+      "options": {
+        "A": "DACEB",
+        "B": "ACDEB",
+        "C": "BCAED",
+        "D": "CDABE"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 47,
+      "section": "English",
+      "question": "Choose the most suitable option to substitute the underlined words in the sentence.\nA person travelling on foot along the roadside was unexpectedly attacked by a group of unidentified individuals.",
+      "options": {
+        "A": "wayfarer",
+        "B": "pedestrian",
+        "C": "spectator",
+        "D": "motorist"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 48,
+      "section": "English",
+      "question": "In the questions given below, a part of the sentence may be incorrect. Below are given alternatives which may improve the sentence. Choose the correct alternative.\nThe manager was angry on his staff for the mistake.",
+      "options": {
+        "A": "The manager was angry from his staff for the mistake.",
+        "B": "The manager was angry with his staff for the mistake.",
+        "C": "The manager was angry by his staff for the mistake.",
+        "D": "The manager was angry into his staff for the mistake."
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 49,
+      "section": "English",
+      "question": "Choose the correct direct speech form of the given sentence.\nThe teacher said that the students had completed their projects.",
+      "options": {
+        "A": "The teacher said, \"The students have completed their projects.\"",
+        "B": "The teacher said, \"The students has completed their projects.\"",
+        "C": "The teacher said, \"The students had completed their projects.\"",
+        "D": "The teacher said, \"The students are completing their projects.\""
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 50,
+      "section": "English",
+      "question": "Choose the word that best completes the sentence with the synonym of the highlighted word.\nHer reluctant agreement indicated she was ________ to accept the proposal.",
+      "options": {
+        "A": "hilarious",
+        "B": "unwilling",
+        "C": "passive",
+        "D": "uncertain"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 51,
+      "section": "English",
+      "question": "Which option is the closest in meaning to the underlined word in the given sentence?\nHer meticulous approach to planning resulted in a highly successful event.",
+      "options": {
+        "A": "magnanimous",
+        "B": "thorough",
+        "C": "elaborate",
+        "D": "punctual"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 52,
+      "section": "English",
+      "question": "The following sentence has been divided into four segments. Identify the segment that contains an error.\nThe chef prepares ingredients, / cook meals, tastes dishes, / and decorates plates /in the kitchen.",
+      "options": {
+        "A": "and decorates plates",
+        "B": "The chef prepares ingredients,",
+        "C": "cook meals, tastes dishes,",
+        "D": "in the kitchen."
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 53,
+      "section": "English",
+      "question": "Out of the four alternatives, choose the one that can be used as a substitute for the bracketed word segment.\n(The art and practice of compiling, editing, and writing dictionaries by studying the meanings, usage, and pronunciation of words) helps people create and improve dictionaries.",
+      "options": {
+        "A": "Lexicography",
+        "B": "Translation",
+        "C": "Linguistics",
+        "D": "Editing"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 54,
+      "section": "English",
+      "question": "Identify the meaning of the given idiom.\nTo burst someone's bubble",
+      "options": {
+        "A": "To correct someone's misunderstanding politely",
+        "B": "To suddenly shatter someone's illusion or sense of happiness",
+        "C": "To disappoint someone by revealing the truth",
+        "D": "To criticize someone's ideas or plans bluntly"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 55,
+      "section": "English",
+      "question": "Select the option which can be used as a one-word substitute for the given highlighted group of words.\nThe rise of digital streaming quickly made physical VHS tapes something that is no longer in use in most modern households.",
+      "options": {
+        "A": "modern",
+        "B": "antique",
+        "C": "ancient",
+        "D": "obsolete"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 56,
+      "section": "English",
+      "question": "Convert the following passive sentence into the correct active form.\nThe revised environmental compliance standards had been formally endorsed by all participating member states before the new administrative cycle commenced.",
+      "options": {
+        "A": "All participating member states have formally endorsed the revised environmental compliance standards before the new administrative cycle had commenced.",
+        "B": "All participating member states formally endorsed the revised environmental compliance standards before the new administrative cycle has commenced.",
+        "C": "All participating member states had formally endorsed the revised environmental compliance standards before the new administrative cycle commenced.",
+        "D": "All participating member states had been formally endorsing the revised environmental compliance standards before the new administrative cycle commenced."
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 57,
+      "section": "English",
+      "question": "Identify the sentence that uses future tense correctly to describe a conditional event.",
+      "options": {
+        "A": "If she finishes her assignment on time, she will join us for dinner.",
+        "B": "If she finished her assignment on time, she will join us for dinner.",
+        "C": "If she finishes her assignment on time, she joins us for dinner.",
+        "D": "If she will finish her assignment on time, she will join us for dinner."
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 58,
+      "section": "English",
+      "question": "Choose the correct proverb to replace the highlighted part of the following sentence.\nThe manager decided to hire the first applicant who showed up, believing that the person who arrives first has the best chance of success.",
+      "options": {
+        "A": "all that glitters is not gold",
+        "B": "a rolling stone gathers no moss",
+        "C": "actions speak louder than words",
+        "D": "the early bird catches the worm"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 59,
+      "section": "English",
+      "question": "Select the sentence from the given options in which the adverb is used incorrectly.",
+      "options": {
+        "A": "The chef carefully arranged the dishes on the table.",
+        "B": "She quickly finished her bowl of noodles.",
+        "C": "The waiter served politely the guests.",
+        "D": "The baker patiently decorated the cake."
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 60,
+      "section": "English",
+      "question": "Identify the segment of the sentence that contains a grammatical error.\n(P) She studied hard/ (Q) although she wanted to get good marks/ (R) and passed the exam/ (S) with distinction.",
+      "options": {
+        "A": "S",
+        "B": "Q",
+        "C": "R",
+        "D": "P"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 61,
+      "section": "English",
+      "question": "Comprehension: Read the given passage carefully and answer the questions that follow.\nThe expression \"blind as a bat\" is commonly used to describe someone who cannot see well, but this phrase is scientifically inaccurate. Bats are not blind; in fact, many species possess reasonably good eyesight. While bats rely heavily on a system called echolocation to navigate in darkness, their eyes still function effectively in low light conditions. Echolocation works when bats produce high-frequency sounds that bounce off objects and return as echoes. By interpreting these echoes, bats can detect obstacles and locate insects while flying. This ability allows them to move with remarkable precision even in complete darkness. Scientists explain that bats combine both vision and echolocation to survive and hunt successfully. The myth likely developed because bats are nocturnal animals that are rarely seen during daylight. However, research clearly shows that bats are not helpless creatures but highly adapted animals with sophisticated sensory abilities.\n\nSubQuestion No: 61\nIdentify the main theme of the passage.",
+      "options": {
+        "A": "Many bat species possess effective eyesight in darkness.",
+        "B": "Bats use echolocation to detect insects and obstacles.",
+        "C": "Animals often develop sensory systems suited for survival.",
+        "D": "The belief that bats are blind is scientifically incorrect."
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 62,
+      "section": "English",
+      "question": "Comprehension: Read the given passage carefully and answer the questions that follow.\nThe expression \"blind as a bat\" is commonly used to describe someone who cannot see well, but this phrase is scientifically inaccurate. Bats are not blind; in fact, many species possess reasonably good eyesight. While bats rely heavily on a system called echolocation to navigate in darkness, their eyes still function effectively in low light conditions. Echolocation works when bats produce high-frequency sounds that bounce off objects and return as echoes. By interpreting these echoes, bats can detect obstacles and locate insects while flying. This ability allows them to move with remarkable precision even in complete darkness. Scientists explain that bats combine both vision and echolocation to survive and hunt successfully. The myth likely developed because bats are nocturnal animals that are rarely seen during daylight. However, research clearly shows that bats are not helpless creatures but highly adapted animals with sophisticated sensory abilities.\n\nSubQuestion No: 62\nIdentify the tone of the passage.",
+      "options": {
+        "A": "Critical",
+        "B": "Humorous",
+        "C": "Informative",
+        "D": "Emotional"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 63,
+      "section": "English",
+      "question": "Comprehension: Read the given passage carefully and answer the questions that follow.\nThe expression \"blind as a bat\" is commonly used to describe someone who cannot see well, but this phrase is scientifically inaccurate. Bats are not blind; in fact, many species possess reasonably good eyesight. While bats rely heavily on a system called echolocation to navigate in darkness, their eyes still function effectively in low light conditions. Echolocation works when bats produce high-frequency sounds that bounce off objects and return as echoes. By interpreting these echoes, bats can detect obstacles and locate insects while flying. This ability allows them to move with remarkable precision even in complete darkness. Scientists explain that bats combine both vision and echolocation to survive and hunt successfully. The myth likely developed because bats are nocturnal animals that are rarely seen during daylight. However, research clearly shows that bats are not helpless creatures but highly adapted animals with sophisticated sensory abilities.\n\nSubQuestion No: 63\nIdentify the option that best connects the passage to a real-life situation.",
+      "options": {
+        "A": "A scientist studies how bats locate insects using echolocation at night.",
+        "B": "A student writes notes about animals that live inside dark caves.",
+        "C": "A teacher explains that bats are not blind despite common sayings.",
+        "D": "A tourist watches bats flying silently around caves during evening."
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 64,
+      "section": "English",
+      "question": "Comprehension: Read the given passage carefully and answer the questions that follow.\nThe expression \"blind as a bat\" is commonly used to describe someone who cannot see well, but this phrase is scientifically inaccurate. Bats are not blind; in fact, many species possess reasonably good eyesight. While bats rely heavily on a system called echolocation to navigate in darkness, their eyes still function effectively in low light conditions. Echolocation works when bats produce high-frequency sounds that bounce off objects and return as echoes. By interpreting these echoes, bats can detect obstacles and locate insects while flying. This ability allows them to move with remarkable precision even in complete darkness. Scientists explain that bats combine both vision and echolocation to survive and hunt successfully. The myth likely developed because bats are nocturnal animals that are rarely seen during daylight. However, research clearly shows that bats are not helpless creatures but highly adapted animals with sophisticated sensory abilities.\n\nSubQuestion No: 64\nIdentify the word that is closest in meaning to 'sophisticated'.",
+      "options": {
+        "A": "Refined",
+        "B": "Complex",
+        "C": "Advanced",
+        "D": "Skilled"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 65,
+      "section": "English",
+      "question": "Comprehension: Read the given passage carefully and answer the questions that follow.\nThe expression \"blind as a bat\" is commonly used to describe someone who cannot see well, but this phrase is scientifically inaccurate. Bats are not blind; in fact, many species possess reasonably good eyesight. While bats rely heavily on a system called echolocation to navigate in darkness, their eyes still function effectively in low light conditions. Echolocation works when bats produce high-frequency sounds that bounce off objects and return as echoes. By interpreting these echoes, bats can detect obstacles and locate insects while flying. This ability allows them to move with remarkable precision even in complete darkness. Scientists explain that bats combine both vision and echolocation to survive and hunt successfully. The myth likely developed because bats are nocturnal animals that are rarely seen during daylight. However, research clearly shows that bats are not helpless creatures but highly adapted animals with sophisticated sensory abilities.\n\nSubQuestion No: 65\nIdentify the sentence in which the word 'navigate' is used correctly.",
+      "options": {
+        "A": "The chef navigated spices carefully while preparing dinner.",
+        "B": "The student navigated homework quickly before dinner.",
+        "C": "The artist navigated colours across the large canvas.",
+        "D": "The pilot navigated the aircraft safely through heavy clouds."
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 66,
+      "section": "Odia",
+      "question": "ଆମେ ଯେତେବେଳେ ତାଙ୍କ ଘରେ ପହଞ୍ଚିଲୁ ଆଈ ନାତିନାତୁଣୀମାନଙ୍କୁ ଗପ ______ ।",
+      "options": {
+        "A": "ଶୁଣାଇଛି",
+        "B": "ଶୁଣାଉଥିଲେ",
+        "C": "ଶୁଣାଉଛନ୍ତି",
+        "D": "ଶୁଣାଇବେ"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 67,
+      "section": "Odia",
+      "question": "ଦିଆଯାଇଥିବା ଓଡ଼ିଆ ବାକ୍ୟର ସବୁଠାରୁ ଉପଯୁକ୍ତ ଇଂରାଜୀ ଅନୁବାଦ ବିକଳ୍ପ ବାଛନ୍ତୁ ।\nତୁମ ବାପା କଲେଜର କେଉଁ ବିଭାଗରେ ପ୍ରଫେସର ଥିଲେ?",
+      "options": {
+        "A": "In which department is your father a professor?",
+        "B": "In which Department of the college was your father a professor?",
+        "C": "In which department of the college your father will be a professor?",
+        "D": "In which Department of the college is your father teaching?"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 68,
+      "section": "Odia",
+      "question": "ନିମ୍ନରେ ଦିଆଯାଇଥିବା ବିକଳ୍ପ ମଧ୍ୟରୁ ଉପଯୁକ୍ତ ବିପରୀତ ଶବ୍ଦ ଚୟନ କରନ୍ତୁ\nଟୋକା",
+      "options": {
+        "A": "ବୁଢୀ",
+        "B": "ଯୁବତୀ",
+        "C": "ଯୁବକ",
+        "D": "ବୁଢା"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 69,
+      "section": "Odia",
+      "question": "ମୁଁ ବଜାରକୁ ଯାଇପାରିଲି ନାହିଁ ______ ପ୍ରବଳ ବର୍ଷା ହେଉଥିଲା।",
+      "options": {
+        "A": "ଯେତେବେଳେ",
+        "B": "ଯଦିଓ",
+        "C": "କାରଣ",
+        "D": "ଯଦି"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 70,
+      "section": "Odia",
+      "question": "ଦିଆଯାଇଥିବା ଓଡ଼ିଆ ବାକ୍ୟର ସବୁଠାରୁ ଉପଯୁକ୍ତ ଇଂରାଜୀ ଅନୁବାଦ ବିକଳ୍ପ ବାଛନ୍ତୁ ।\nମୋ ବାପାଙ୍କ ଚାରିଜଣ ଭଉଣୀ ଓ ଦୁଇଜଣ ଭାଇ ଅଛନ୍ତି।",
+      "options": {
+        "A": "My father has four sisters and two brothers.",
+        "B": "My father should have four sisters and two brothers.",
+        "C": "My father has four sister and two brother.",
+        "D": "My father had four sisters and two brothers."
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 71,
+      "section": "Odia",
+      "question": "ସେ ଗତକାଲି ଏକ ଚିଠି ______ ।",
+      "options": {
+        "A": "ଲେଖୁଆସିଛନ୍ତି",
+        "B": "ଲେଖୁଥିଲେ",
+        "C": "ଲେଖେ",
+        "D": "ଲେଖୁବ"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 72,
+      "section": "Odia",
+      "question": "ଦିଆଯାଇଥିବା ଇଂରାଜୀ ବାକ୍ୟକୁ ଓଡ଼ିଆରେ ଅନୁବାଦ କର।\nHe came two hours before.",
+      "options": {
+        "A": "ସେ ଦୁଇ ଘଣ୍ଟା ପୂର୍ବରୁ ଆସୁଥିଲେ।",
+        "B": "ସେ ଦୁଇ ଘଣ୍ଟା ପୂର୍ବରୁ ଆସିବେ।",
+        "C": "ସେ ଦୁଇ ଘଣ୍ଟା ପୂର୍ବରୁ ଆସିଥିଲେ।",
+        "D": "ସେ ଦୁଇ ଘଣ୍ଟା ପୂର୍ବରୁ ଆସିଛନ୍ତି।"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 73,
+      "section": "Odia",
+      "question": "ନିମ୍ନରେ ଦିଆଯାଇଥିବା ବିକଳ୍ପ ମଧ୍ୟରୁ ଉପଯୁକ୍ତ ସମାନାର୍ଥକ ଶବ୍ଦ ଚୟନ କରନ୍ତୁ ।\nଲତିକା",
+      "options": {
+        "A": "ପତ୍ର",
+        "B": "ଗଛ",
+        "C": "ଲତା",
+        "D": "ପୁଷ୍ପ"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 74,
+      "section": "Odia",
+      "question": "ନିମ୍ନରେ ଦିଆଯାଇଥିବା ବିକଳ୍ପ ମଧ୍ୟରୁ ଉପଯୁକ୍ତ ବିପରୀତ ଶବ୍ଦ ଚୟନ କରନ୍ତୁ\nଓଲୁ",
+      "options": {
+        "A": "ଠକ",
+        "B": "ସିଆଣା",
+        "C": "ଶାନ୍ତ",
+        "D": "ବୋକା"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 75,
+      "section": "Odia",
+      "question": "“ଅଳକ୍ତକ” ର ତଦ୍ଭବ ଶବ୍ଦ କ'ଣ ହେବ?",
+      "options": {
+        "A": "ଅଳତା",
+        "B": "ଚୁଡି",
+        "C": "ବିନ୍ଦି",
+        "D": "ସିନ୍ଦୁର"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 76,
+      "section": "Odia",
+      "question": "Comprehension: ଦିଆଯାଇଥିବା ଗଦ୍ୟାଂଶଟି ସାବଧାନରେ ପଢ଼ି, ନିମ୍ନୋକ୍ତ ପ୍ରଶ୍ନମାନଙ୍କର ସଠିକ ଉତ୍ତର ପ୍ରଦାନ କର।\nଅତୀତରେ ମାନବ ବନ୍ୟପଶୁମାନଙ୍କ ଗହଣରେ ଜୀବନ ଅତିବାହିତ କରୁଥିଲା । ଜୀବନରକ୍ଷା ପାଇଁ ପଶୁପକ୍ଷୀ ଆଦି ଶିକାର କରି ସେମାନଙ୍କର କଞ୍ଚାମାଂସକୁ ଭକ୍ଷଣ କରୁଥିଲା ସେତେବେଳେ ଶିକାର ତା'ର ଜୀବନଧାରଣ ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ଥିଲା। ବହୁବର୍ଷ ପରେ ସଭ୍ୟତାଲୋକରେ ଉଦ୍‌ବୁଦ୍ଧ ହୋଇ ମଣିଷ ସଭ୍ୟ ହେଲା ମାତ୍ର ତା'ର ସେହି ପଶୁ ପ୍ରବୃତ୍ତିକୁ ସେ ପରିହାର କଲାନାହିଁ । ଶିକାର ପ୍ରିୟତାରେ ପ୍ରଲୁବ୍ଧ ହୋଇ ଅଥବା ସଭ୍ୟତାଲୋକରେ ଅନ୍ଧହୋଇ ସେ ବନ୍ୟଜନ୍ତୁଙ୍କୁ ନିଃଶେଷ କରିବାକୁ ବସିଲା । ମାତ୍ର ଶିକାରର ବିଳାସ କିମ୍ବା ମାଂସର ଆବଶ୍ୟକତା ପଶୁର ଚମଡା ଆଜି ବିଶେଷ ଦରକାରୀବୋଧ ହୋଇଛି । ତେଣୁ ବନ୍ୟଜନ୍ତୁ ହତ୍ୟା ଅପେକ୍ଷା ତା'ର ସଂରକ୍ଷଣ ଆଜିର ଯୁଗରେ ଏକାନ୍ତ ଆବଶ୍ୟକ ହୋଇପଡିଛି । ବନ୍ୟ ସଂରକ୍ଷଣ ପରି ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣ ଆଜିର ଯୁଗ ପାଇଁ, ମାନବ ସମାଜ ପାଇଁ ଏକ ତାତ୍ପର୍ଯ୍ୟପୂର୍ଣ୍ଣ ଘଟଣା । ଆମ ଦେଶର ପୁରାଣ ପରମ୍ପରା ଏବଂ ଧର୍ମଧାରାରେ ‘ଜୀବ ପ୍ରତି ଦୟା କର’ ନୀତିକୁ ଦେଖୁବାକୁ ମିଳିଥାଏ । ସେତେବେଳେ ରାଜାମାନେ ମୃଗୟା ବିନୋଦରେ ଯାଉଥିଲେ ସତ ମାତ୍ର ଆଶ୍ରମରେ ପାଳିତ ପଶୁଙ୍କୁ ବଧ କରିବାକୁ ସମସ୍ତଙ୍କ ପାଇଁ ନିଷେଧ ଥିଲା । ସମ୍ରାଟ ଅଶୋକ ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣ ଏବଂ ଅରଣ୍ୟ ସମ୍ପଦର ଉପଯୁକ୍ତ ରକ୍ଷଣାବେକ୍ଷଣ ପାଇଁ ପଦକ୍ଷେପ ଗ୍ରହଣ କରିଥିଲେ । ଜୀବ ହତ୍ୟା ଯେ ମହାପାପ । ଏହା ସେ ବୌଦ୍ଧଧର୍ମ ଗ୍ରହଣ କରିସାରିବା ପରେ ବୁଝିଥିଲେ, ଏଥିପାଇଁ ପଶୁବଧକୁ ସେ ସମ୍ପୂର୍ଣ୍ଣ ନିଷେଧ କରିଥିଲେ । ଏଥିରୁ ଜଣାଯାଏ ଧାର୍ମିକ ଚିନ୍ତାଧାରା ପ୍ରକାରାନ୍ତରେ ବନ୍ୟଜନ୍ତୁଙ୍କୁ ସୁରକ୍ଷା ପ୍ରଦାନ କରୁଥିଲା ।\n\nSubQuestion No: 76\nଏହି ଗଦ୍ୟାଂଶ ପାଇଁ ସବୁଠାରୁ ଉପଯୁକ୍ତ ଶୀର୍ଷକ କଣ?",
+      "options": {
+        "A": "ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣର ପ୍ରୟୋଜନୀୟତା",
+        "B": "ବନ୍ୟଜନ୍ତୁ ହତ୍ୟାର କାହାଣୀ",
+        "C": "ସମ୍ରାଟ ଅଶୋକଙ୍କ ଜୀବନଚରିତ",
+        "D": "ମଣିଷ ଓ ପଶୁର ମିତ୍ରତା"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 77,
+      "section": "Odia",
+      "question": "Comprehension: ଦିଆଯାଇଥିବା ଗଦ୍ୟାଂଶଟି ସାବଧାନରେ ପଢ଼ି, ନିମ୍ନୋକ୍ତ ପ୍ରଶ୍ନମାନଙ୍କର ସଠିକ ଉତ୍ତର ପ୍ରଦାନ କର।\nଅତୀତରେ ମାନବ ବନ୍ୟପଶୁମାନଙ୍କ ଗହଣରେ ଜୀବନ ଅତିବାହିତ କରୁଥିଲା । ଜୀବନରକ୍ଷା ପାଇଁ ପଶୁପକ୍ଷୀ ଆଦି ଶିକାର କରି ସେମାନଙ୍କର କଞ୍ଚାମାଂସକୁ ଭକ୍ଷଣ କରୁଥିଲା ସେତେବେଳେ ଶିକାର ତା'ର ଜୀବନଧାରଣ ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ଥିଲା। ବହୁବର୍ଷ ପରେ ସଭ୍ୟତାଲୋକରେ ଉଦ୍‌ବୁଦ୍ଧ ହୋଇ ମଣିଷ ସଭ୍ୟ ହେଲା ମାତ୍ର ତା'ର ସେହି ପଶୁ ପ୍ରବୃତ୍ତିକୁ ସେ ପରିହାର କଲାନାହିଁ । ଶିକାର ପ୍ରିୟତାରେ ପ୍ରଲୁବ୍ଧ ହୋଇ ଅଥବା ସଭ୍ୟତାଲୋକରେ ଅନ୍ଧହୋଇ ସେ ବନ୍ୟଜନ୍ତୁଙ୍କୁ ନିଃଶେଷ କରିବାକୁ ବସିଲା । ମାତ୍ର ଶିକାରର ବିଳାସ କିମ୍ବା ମାଂସର ଆବଶ୍ୟକତା ପଶୁର ଚମଡା ଆଜି ବିଶେଷ ଦରକାରୀବୋଧ ହୋଇଛି । ତେଣୁ ବନ୍ୟଜନ୍ତୁ ହତ୍ୟା ଅପେକ୍ଷା ତା'ର ସଂରକ୍ଷଣ ଆଜିର ଯୁଗରେ ଏକାନ୍ତ ଆବଶ୍ୟକ ହୋଇପଡିଛି । ବନ୍ୟ ସଂରକ୍ଷଣ ପରି ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣ ଆଜିର ଯୁଗ ପାଇଁ, ମାନବ ସମାଜ ପାଇଁ ଏକ ତାତ୍ପର୍ଯ୍ୟପୂର୍ଣ୍ଣ ଘଟଣା । ଆମ ଦେଶର ପୁରାଣ ପରମ୍ପରା ଏବଂ ଧର୍ମଧାରାରେ ‘ଜୀବ ପ୍ରତି ଦୟା କର’ ନୀତିକୁ ଦେଖୁବାକୁ ମିଳିଥାଏ । ସେତେବେଳେ ରାଜାମାନେ ମୃଗୟା ବିନୋଦରେ ଯାଉଥିଲେ ସତ ମାତ୍ର ଆଶ୍ରମରେ ପାଳିତ ପଶୁଙ୍କୁ ବଧ କରିବାକୁ ସମସ୍ତଙ୍କ ପାଇଁ ନିଷେଧ ଥିଲା । ସମ୍ରାଟ ଅଶୋକ ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣ ଏବଂ ଅରଣ୍ୟ ସମ୍ପଦର ଉପଯୁକ୍ତ ରକ୍ଷଣାବେକ୍ଷଣ ପାଇଁ ପଦକ୍ଷେପ ଗ୍ରହଣ କରିଥିଲେ । ଜୀବ ହତ୍ୟା ଯେ ମହାପାପ । ଏହା ସେ ବୌଦ୍ଧଧର୍ମ ଗ୍ରହଣ କରିସାରିବା ପରେ ବୁଝିଥିଲେ, ଏଥିପାଇଁ ପଶୁବଧକୁ ସେ ସମ୍ପୂର୍ଣ୍ଣ ନିଷେଧ କରିଥିଲେ । ଏଥିରୁ ଜଣାଯାଏ ଧାର୍ମିକ ଚିନ୍ତାଧାରା ପ୍ରକାରାନ୍ତରେ ବନ୍ୟଜନ୍ତୁଙ୍କୁ ସୁରକ୍ଷା ପ୍ରଦାନ କରୁଥିଲା ।\n\nSubQuestion No: 77\n\"ଜୀବ ପ୍ରତି ଦୟା\" ନୀତିକୁ ବାସ୍ତବ ଜୀବନରେ କେଉଁ ପରିସ୍ଥିତି ସହିତ ସର୍ବାଧିକ ସଂଯୋଗ କରାଯାଇପାରେ?",
+      "options": {
+        "A": "ଅରଣ୍ୟ କାଟିବା",
+        "B": "ଜୀବଜନ୍ତୁଙ୍କୁ କ୍ଷତି କରିବା",
+        "C": "ନଦୀ ପ୍ରଦୂଷଣ କରିବା",
+        "D": "ପଶୁ-ପକ୍ଷୀଙ୍କୁ ଖାଦ୍ୟ ଦେବା"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 78,
+      "section": "Odia",
+      "question": "Comprehension: ଦିଆଯାଇଥିବା ଗଦ୍ୟାଂଶଟି ସାବଧାନରେ ପଢ଼ି, ନିମ୍ନୋକ୍ତ ପ୍ରଶ୍ନମାନଙ୍କର ସଠିକ ଉତ୍ତର ପ୍ରଦାନ କର।\nଅତୀତରେ ମାନବ ବନ୍ୟପଶୁମାନଙ୍କ ଗହଣରେ ଜୀବନ ଅତିବାହିତ କରୁଥିଲା । ଜୀବନରକ୍ଷା ପାଇଁ ପଶୁପକ୍ଷୀ ଆଦି ଶିକାର କରି ସେମାନଙ୍କର କଞ୍ଚାମାଂସକୁ ଭକ୍ଷଣ କରୁଥିଲା ସେତେବେଳେ ଶିକାର ତା'ର ଜୀବନଧାରଣ ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ଥିଲା। ବହୁବର୍ଷ ପରେ ସଭ୍ୟତାଲୋକରେ ଉଦ୍‌ବୁଦ୍ଧ ହୋଇ ମଣିଷ ସଭ୍ୟ ହେଲା ମାତ୍ର ତା'ର ସେହି ପଶୁ ପ୍ରବୃତ୍ତିକୁ ସେ ପରିହାର କଲାନାହିଁ । ଶିକାର ପ୍ରିୟତାରେ ପ୍ରଲୁବ୍ଧ ହୋଇ ଅଥବା ସଭ୍ୟତାଲୋକରେ ଅନ୍ଧହୋଇ ସେ ବନ୍ୟଜନ୍ତୁଙ୍କୁ ନିଃଶେଷ କରିବାକୁ ବସିଲା । ମାତ୍ର ଶିକାରର ବିଳାସ କିମ୍ବା ମାଂସର ଆବଶ୍ୟକତା ପଶୁର ଚମଡା ଆଜି ବିଶେଷ ଦରକାରୀବୋଧ ହୋଇଛି । ତେଣୁ ବନ୍ୟଜନ୍ତୁ ହତ୍ୟା ଅପେକ୍ଷା ତା'ର ସଂରକ୍ଷଣ ଆଜିର ଯୁଗରେ ଏକାନ୍ତ ଆବଶ୍ୟକ ହୋଇପଡିଛି । ବନ୍ୟ ସଂରକ୍ଷଣ ପରି ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣ ଆଜିର ଯୁଗ ପାଇଁ, ମାନବ ସମାଜ ପାଇଁ ଏକ ତାତ୍ପର୍ଯ୍ୟପୂର୍ଣ୍ଣ ଘଟଣା । ଆମ ଦେଶର ପୁରାଣ ପରମ୍ପରା ଏବଂ ଧର୍ମଧାରାରେ ‘ଜୀବ ପ୍ରତି ଦୟା କର’ ନୀତିକୁ ଦେଖୁବାକୁ ମିଳିଥାଏ । ସେତେବେଳେ ରାଜାମାନେ ମୃଗୟା ବିନୋଦରେ ଯାଉଥିଲେ ସତ ମାତ୍ର ଆଶ୍ରମରେ ପାଳିତ ପଶୁଙ୍କୁ ବଧ କରିବାକୁ ସମସ୍ତଙ୍କ ପାଇଁ ନିଷେଧ ଥିଲା । ସମ୍ରାଟ ଅଶୋକ ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣ ଏବଂ ଅରଣ୍ୟ ସମ୍ପଦର ଉପଯୁକ୍ତ ରକ୍ଷଣାବେକ୍ଷଣ ପାଇଁ ପଦକ୍ଷେପ ଗ୍ରହଣ କରିଥିଲେ । ଜୀବ ହତ୍ୟା ଯେ ମହାପାପ । ଏହା ସେ ବୌଦ୍ଧଧର୍ମ ଗ୍ରହଣ କରିସାରିବା ପରେ ବୁଝିଥିଲେ, ଏଥିପାଇଁ ପଶୁବଧକୁ ସେ ସମ୍ପୂର୍ଣ୍ଣ ନିଷେଧ କରିଥିଲେ । ଏଥିରୁ ଜଣାଯାଏ ଧାର୍ମିକ ଚିନ୍ତାଧାରା ପ୍ରକାରାନ୍ତରେ ବନ୍ୟଜନ୍ତୁଙ୍କୁ ସୁରକ୍ଷା ପ୍ରଦାନ କରୁଥିଲା ।\n\nSubQuestion No: 78\n\"ସଂରକ୍ଷଣ\" ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କଣ?",
+      "options": {
+        "A": "ସୁରକ୍ଷା",
+        "B": "ପ୍ରତିରକ୍ଷା",
+        "C": "ରକ୍ଷା",
+        "D": "ବିନାଶ"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 79,
+      "section": "Odia",
+      "question": "Comprehension: ଦିଆଯାଇଥିବା ଗଦ୍ୟାଂଶଟି ସାବଧାନରେ ପଢ଼ି, ନିମ୍ନୋକ୍ତ ପ୍ରଶ୍ନମାନଙ୍କର ସଠିକ ଉତ୍ତର ପ୍ରଦାନ କର।\nଅତୀତରେ ମାନବ ବନ୍ୟପଶୁମାନଙ୍କ ଗହଣରେ ଜୀବନ ଅତିବାହିତ କରୁଥିଲା । ଜୀବନରକ୍ଷା ପାଇଁ ପଶୁପକ୍ଷୀ ଆଦି ଶିକାର କରି ସେମାନଙ୍କର କଞ୍ଚାମାଂସକୁ ଭକ୍ଷଣ କରୁଥିଲା ସେତେବେଳେ ଶିକାର ତା'ର ଜୀବନଧାରଣ ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ଥିଲା। ବହୁବର୍ଷ ପରେ ସଭ୍ୟତାଲୋକରେ ଉଦ୍‌ବୁଦ୍ଧ ହୋଇ ମଣିଷ ସଭ୍ୟ ହେଲା ମାତ୍ର ତା'ର ସେହି ପଶୁ ପ୍ରବୃତ୍ତିକୁ ସେ ପରିହାର କଲାନାହିଁ । ଶିକାର ପ୍ରିୟତାରେ ପ୍ରଲୁବ୍ଧ ହୋଇ ଅଥବା ସଭ୍ୟତାଲୋକରେ ଅନ୍ଧହୋଇ ସେ ବନ୍ୟଜନ୍ତୁଙ୍କୁ ନିଃଶେଷ କରିବାକୁ ବସିଲା । ମାତ୍ର ଶିକାରର ବିଳାସ କିମ୍ବା ମାଂସର ଆବଶ୍ୟକତା ପଶୁର ଚମଡା ଆଜି ବିଶେଷ ଦରକାରୀବୋଧ ହୋଇଛି । ତେଣୁ ବନ୍ୟଜନ୍ତୁ ହତ୍ୟା ଅପେକ୍ଷା ତା'ର ସଂରକ୍ଷଣ ଆଜିର ଯୁଗରେ ଏକାନ୍ତ ଆବଶ୍ୟକ ହୋଇପଡିଛି । ବନ୍ୟ ସଂରକ୍ଷଣ ପରି ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣ ଆଜିର ଯୁଗ ପାଇଁ, ମାନବ ସମାଜ ପାଇଁ ଏକ ତାତ୍ପର୍ଯ୍ୟପୂର୍ଣ୍ଣ ଘଟଣା । ଆମ ଦେଶର ପୁରାଣ ପରମ୍ପରା ଏବଂ ଧର୍ମଧାରାରେ ‘ଜୀବ ପ୍ରତି ଦୟା କର’ ନୀତିକୁ ଦେଖୁବାକୁ ମିଳିଥାଏ । ସେତେବେଳେ ରାଜାମାନେ ମୃଗୟା ବିନୋଦରେ ଯାଉଥିଲେ ସତ ମାତ୍ର ଆଶ୍ରମରେ ପାଳିତ ପଶୁଙ୍କୁ ବଧ କରିବାକୁ ସମସ୍ତଙ୍କ ପାଇଁ ନିଷେଧ ଥିଲା । ସମ୍ରାଟ ଅଶୋକ ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣ ଏବଂ ଅରଣ୍ୟ ସମ୍ପଦର ଉପଯୁକ୍ତ ରକ୍ଷଣାବେକ୍ଷଣ ପାଇଁ ପଦକ୍ଷେପ ଗ୍ରହଣ କରିଥିଲେ । ଜୀବ ହତ୍ୟା ଯେ ମହାପାପ । ଏହା ସେ ବୌଦ୍ଧଧର୍ମ ଗ୍ରହଣ କରିସାରିବା ପରେ ବୁଝିଥିଲେ, ଏଥିପାଇଁ ପଶୁବଧକୁ ସେ ସମ୍ପୂର୍ଣ୍ଣ ନିଷେଧ କରିଥିଲେ । ଏଥିରୁ ଜଣାଯାଏ ଧାର୍ମିକ ଚିନ୍ତାଧାରା ପ୍ରକାରାନ୍ତରେ ବନ୍ୟଜନ୍ତୁଙ୍କୁ ସୁରକ୍ଷା ପ୍ରଦାନ କରୁଥିଲା ।\n\nSubQuestion No: 79\n\"ମୃଗୟା\" ଶବ୍ଦର ଅର୍ଥ କଣ?",
+      "options": {
+        "A": "ଶିକାର କରିବା",
+        "B": "ଜଙ୍ଗଲରେ ଗଛ ଲଗାଇବା",
+        "C": "ପଶୁ-ପକ୍ଷୀ ପାଳନ କରିବା",
+        "D": "ଜୀବଜନ୍ତୁ ସଂରକ୍ଷଣ"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 80,
+      "section": "Odia",
+      "question": "Comprehension: ଦିଆଯାଇଥିବା ଗଦ୍ୟାଂଶଟି ସାବଧାନରେ ପଢ଼ି, ନିମ୍ନୋକ୍ତ ପ୍ରଶ୍ନମାନଙ୍କର ସଠିକ ଉତ୍ତର ପ୍ରଦାନ କର।\nଅତୀତରେ ମାନବ ବନ୍ୟପଶୁମାନଙ୍କ ଗହଣରେ ଜୀବନ ଅତିବାହିତ କରୁଥିଲା । ଜୀବନରକ୍ଷା ପାଇଁ ପଶୁପକ୍ଷୀ ଆଦି ଶିକାର କରି ସେମାନଙ୍କର କଞ୍ଚାମାଂସକୁ ଭକ୍ଷଣ କରୁଥିଲା ସେତେବେଳେ ଶିକାର ତା'ର ଜୀବନଧାରଣ ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ଥିଲା। ବହୁବର୍ଷ ପରେ ସଭ୍ୟତାଲୋକରେ ଉଦ୍‌ବୁଦ୍ଧ ହୋଇ ମଣିଷ ସଭ୍ୟ ହେଲା ମାତ୍ର ତା'ର ସେହି ପଶୁ ପ୍ରବୃତ୍ତିକୁ ସେ ପରିହାର କଲାନାହିଁ । ଶିକାର ପ୍ରିୟତାରେ ପ୍ରଲୁବ୍ଧ ହୋଇ ଅଥବା ସଭ୍ୟତାଲୋକରେ ଅନ୍ଧହୋଇ ସେ ବନ୍ୟଜନ୍ତୁଙ୍କୁ ନିଃଶେଷ କରିବାକୁ ବସିଲା । ମାତ୍ର ଶିକାରର ବିଳାସ କିମ୍ବା ମାଂସର ଆବଶ୍ୟକତା ପଶୁର ଚମଡା ଆଜି ବିଶେଷ ଦରକାରୀବୋଧ ହୋଇଛି । ତେଣୁ ବନ୍ୟଜନ୍ତୁ ହତ୍ୟା ଅପେକ୍ଷା ତା'ର ସଂରକ୍ଷଣ ଆଜିର ଯୁଗରେ ଏକାନ୍ତ ଆବଶ୍ୟକ ହୋଇପଡିଛି । ବନ୍ୟ ସଂରକ୍ଷଣ ପରି ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣ ଆଜିର ଯୁଗ ପାଇଁ, ମାନବ ସମାଜ ପାଇଁ ଏକ ତାତ୍ପର୍ଯ୍ୟପୂର୍ଣ୍ଣ ଘଟଣା । ଆମ ଦେଶର ପୁରାଣ ପରମ୍ପରା ଏବଂ ଧର୍ମଧାରାରେ ‘ଜୀବ ପ୍ରତି ଦୟା କର’ ନୀତିକୁ ଦେଖୁବାକୁ ମିଳିଥାଏ । ସେତେବେଳେ ରାଜାମାନେ ମୃଗୟା ବିନୋଦରେ ଯାଉଥିଲେ ସତ ମାତ୍ର ଆଶ୍ରମରେ ପାଳିତ ପଶୁଙ୍କୁ ବଧ କରିବାକୁ ସମସ୍ତଙ୍କ ପାଇଁ ନିଷେଧ ଥିଲା । ସମ୍ରାଟ ଅଶୋକ ବନ୍ୟଜନ୍ତୁ ସଂରକ୍ଷଣ ଏବଂ ଅରଣ୍ୟ ସମ୍ପଦର ଉପଯୁକ୍ତ ରକ୍ଷଣାବେକ୍ଷଣ ପାଇଁ ପଦକ୍ଷେପ ଗ୍ରହଣ କରିଥିଲେ । ଜୀବ ହତ୍ୟା ଯେ ମହାପାପ । ଏହା ସେ ବୌଦ୍ଧଧର୍ମ ଗ୍ରହଣ କରିସାରିବା ପରେ ବୁଝିଥିଲେ, ଏଥିପାଇଁ ପଶୁବଧକୁ ସେ ସମ୍ପୂର୍ଣ୍ଣ ନିଷେଧ କରିଥିଲେ । ଏଥିରୁ ଜଣାଯାଏ ଧାର୍ମିକ ଚିନ୍ତାଧାରା ପ୍ରକାରାନ୍ତରେ ବନ୍ୟଜନ୍ତୁଙ୍କୁ ସୁରକ୍ଷା ପ୍ରଦାନ କରୁଥିଲା ।\n\nSubQuestion No: 80\nଏହି ଗଦ୍ୟାଂଶର ସଠିକ ସାରାଂଶ କଣ?",
+      "options": {
+        "A": "ବନ୍ୟଜନ୍ତୁଙ୍କ ଚମଡା ଓ ମାଂସର ବ୍ୟବହାର।",
+        "B": "ସମ୍ରାଟ ଅଶୋକ ବନ୍ୟଜନ୍ତୁଙ୍କୁ ସୁରକ୍ଷା ପ୍ରଦାନ କରିଥିଲେ।",
+        "C": "ବନ୍ୟଜନ୍ତୁଙ୍କୁ ସଂରକ୍ଷଣ କରିବା ମାନବଜାତିର ଦାୟିତ୍ଵ, କାରଣ ସେମାନେ ପରିବେଶର ଅଂଶ ଏବଂ ଧାର୍ମିକ ଚିନ୍ତାଧାରାରେ ଏହାର ମହତ୍ତ୍ବ ରହିଛି।",
+        "D": "ପ୍ରାଚୀନ ସମୟରେ ମଣିଷ ବନ୍ୟପଶୁଙ୍କୁ ନିଜର ଆହାର ପାଇଁ ଶିକାର କରୁଥିଲେ।"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 81,
+      "section": "Computer",
+      "question": "In Microsoft Outlook 2013, spell check before sending a message can be activated from:",
+      "options": {
+        "A": "Home -> Message Options",
+        "B": "File -> Options -> Mail",
+        "C": "View -> Proofing Pane",
+        "D": "Insert -> Proofing"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 82,
+      "section": "Computer",
+      "question": "During multitasking, when the operating system transfers CPU control from one process to another by saving and restoring the process state (registers, stack, and program counter), this operation is referred to as:",
+      "options": {
+        "A": "State synchronization cycle",
+        "B": "Process duplication step",
+        "C": "Context switching process",
+        "D": "Context migration process"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 83,
+      "section": "Computer",
+      "question": "In Microsoft Word (Microsoft 365), which tab contains the option to define a new bullet?",
+      "options": {
+        "A": "Design tab",
+        "B": "Insert tab",
+        "C": "Layout tab",
+        "D": "Home tab"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 84,
+      "section": "Computer",
+      "question": "Among the following activities, which is the primary purpose of LinkedIn for professional users?",
+      "options": {
+        "A": "Play online games",
+        "B": "Share personal photographs publicly online",
+        "C": "Network and build business connections",
+        "D": "Post casual personal status updates"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 85,
+      "section": "Computer",
+      "question": "In MS PowerPoint, when slides are displayed in Reading View, the navigation buttons for moving between slides appear:",
+      "options": {
+        "A": "In the upper-left corner of the window",
+        "B": "In the upper-right corner of the window",
+        "C": "In the lower-right corner of the window",
+        "D": "In the lower-left corner of the window"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 86,
+      "section": "Computer",
+      "question": "In MS PowerPoint 2021, when using Browsed at a kiosk, the Esc key serves to:",
+      "options": {
+        "A": "Reset timings",
+        "B": "Pause the animation",
+        "C": "Restart the loop",
+        "D": "Exit the slideshow"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 87,
+      "section": "Computer",
+      "question": "When you choose a font size not listed in the dropdown menu (e.g., typing 13.5 manually), what behaviour does MS Word exhibit?",
+      "options": {
+        "A": "Accepts the custom size and applies it to the selected text.",
+        "B": "Rejects the value and reverts to default.",
+        "C": "Converts it to the nearest valid printer point supported by the system printer.",
+        "D": "Rounds the size to the nearest whole number."
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 88,
+      "section": "Computer",
+      "question": "Which of the following statements correctly distinguishes between RAM and ROM?",
+      "options": {
+        "A": "RAM is permanent memory used to store firmware, while ROM is temporary memory used during program execution.",
+        "B": "RAM and ROM are types of external storage connected via USB.",
+        "C": "RAM is temporary memory used for active processing, while ROM is permanent memory that stores essential system instructions.",
+        "D": "RAM and ROM are both permanent storage devices used to save user files."
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 89,
+      "section": "Computer",
+      "question": "Which function is used to create a date with a specified year, month, and day?",
+      "options": {
+        "A": "Year",
+        "B": "Month",
+        "C": "Day",
+        "D": "Date"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 90,
+      "section": "Computer",
+      "question": "What is the default file format when saving a workbook in Excel 2019 or later?",
+      "options": {
+        "A": ".xls",
+        "B": ".xlsx",
+        "C": ".xlsm",
+        "D": ".csv"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 91,
+      "section": "Computer",
+      "question": "What do you mean by blank representation in PowerPoint?",
+      "options": {
+        "A": "A downloaded Theme",
+        "B": "A presentation with no content or design",
+        "C": "A pre Designed template",
+        "D": "A slide show with transitions"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 92,
+      "section": "Computer",
+      "question": "What does the part before the @ symbol in an email address represent?",
+      "options": {
+        "A": "The name of the website",
+        "B": "The domain name",
+        "C": "The Internet Service Provider",
+        "D": "The unique identity of the user"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 93,
+      "section": "Computer",
+      "question": "Who invented the Analytical Engine, a mechanical computing device capable of input, processing, storing, and output, which is considered the basis of modern computers?",
+      "options": {
+        "A": "Charles Babbage",
+        "B": "Blaise Pascal",
+        "C": "Alan Turing",
+        "D": "Gottfried Wilhelm Leibniz"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 94,
+      "section": "Computer",
+      "question": "Which of the following statements best describes how antivirus software helps protect a computer from viruses?",
+      "options": {
+        "A": "Antivirus software creates new viruses to test the system's resistance.",
+        "B": "Antivirus software increases the computer's processing speed by deleting unused files.",
+        "C": "Antivirus software detects, prevents, and removes malicious programs that can harm a computer system.",
+        "D": "Antivirus software replaces the operating system to secure the computer."
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 95,
+      "section": "Computer",
+      "question": "Physical security focuses on protecting:",
+      "options": {
+        "A": "Software applications",
+        "B": "User passwords",
+        "C": "Hardware and physical assets",
+        "D": "Network cables only"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 96,
+      "section": "Computer",
+      "question": "In MS Word, the shortcut for making text \"Bold\" is:",
+      "options": {
+        "A": "Ctrl + U",
+        "B": "Ctrl + B",
+        "C": "Ctrl + F",
+        "D": "Ctrl + I"
+      },
+      "answer": "B",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 97,
+      "section": "Computer",
+      "question": "Which symbol must a formula in Microsoft Excel 2020 begin with?",
+      "options": {
+        "A": "=",
+        "B": "%",
+        "C": "#",
+        "D": "+"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 98,
+      "section": "Computer",
+      "question": "What is the main goal of network security?",
+      "options": {
+        "A": "To increase the speed of data transmission",
+        "B": "To provide free access to all users",
+        "C": "To reduce network size",
+        "D": "To protect the integrity, confidentiality, and availability of network resources"
+      },
+      "answer": "D",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 99,
+      "section": "Computer",
+      "question": "Which factor can most directly affect the performance of application software?",
+      "options": {
+        "A": "Available RAM and CPU cycles",
+        "B": "Number of installed fonts",
+        "C": "Operating system wallpaper",
+        "D": "Monitor refresh rate"
+      },
+      "answer": "A",
+      "imageAssetPath": null
+    },
+    {
+      "questionNumber": 100,
+      "section": "Computer",
+      "question": "Which of the following is the primary goal of information protection in computer systems?",
+      "options": {
+        "A": "To store large amounts of data",
+        "B": "To make data easily accessible to everyone",
+        "C": "To ensure confidentiality, integrity, and availability of information",
+        "D": "To increase computer speed and efficiency"
+      },
+      "answer": "C",
+      "imageAssetPath": null
+    }
+  ]
+}
