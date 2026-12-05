@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T19:14:37.607Z",
+  "updatedAt": "2026-12-05T19:31:31.855Z",
   "appSettings": {
     "featuredPaperId": "DEMO_OSSC_CGLRE",
     "announcementText": ""
@@ -226,82 +226,57 @@
     {
       "id": "SUBJ_ENGLISH",
       "title": "English",
-      "subtitle": "Grammar, Comprehension & Vocab",
-      "topics": [
-        "Tenses",
-        "Active/Passive",
-        "Error Spotting",
-        "Synonyms"
-      ],
+      "subtitle": "Topic-wise MCQ Practice",
+      "topics": [],
       "iconKey": "AUTO_STORIES",
       "demoPaperId": "DEMO_SUBJ_ENGLISH",
       "isPaid": false,
       "priceInr": 0,
-      "sortOrder": 0
+      "sortOrder": 6
     },
     {
       "id": "SUBJ_ODIA",
       "title": "Odia",
-      "subtitle": "Odia Byakarana & Sahitya",
-      "topics": [
-        "Sandhi",
-        "Samasa",
-        "Roodhi",
-        "Suddha Asuddha"
-      ],
+      "subtitle": "Topic-wise MCQ Practice",
+      "topics": [],
       "iconKey": "TRANSLATE",
       "demoPaperId": "DEMO_SUBJ_ODIA",
       "isPaid": false,
       "priceInr": 0,
-      "sortOrder": 1
+      "sortOrder": 6
     },
     {
       "id": "SUBJ_MATH",
       "title": "Mathematics",
-      "subtitle": "Arithmetic & Data Interpretation",
-      "topics": [
-        "Percentage",
-        "Ratio",
-        "Time & Work",
-        "Mensuration"
-      ],
+      "subtitle": "Topic-wise MCQ Practice",
+      "topics": [],
       "iconKey": "CALCULATE",
       "demoPaperId": "DEMO_SUBJ_MATH",
       "isPaid": false,
       "priceInr": 0,
-      "sortOrder": 2
+      "sortOrder": 6
     },
     {
       "id": "SUBJ_REASONING",
       "title": "Reasoning",
-      "subtitle": "Verbal & Analytical Logic",
-      "topics": [
-        "Coding-Decoding",
-        "Blood Relations",
-        "Syllogism",
-        "Series"
-      ],
+      "subtitle": "Topic-wise MCQ Practice",
+      "topics": [],
       "iconKey": "PSYCHOLOGY",
       "demoPaperId": "DEMO_SUBJ_REASONING",
       "isPaid": false,
       "priceInr": 0,
-      "sortOrder": 3
+      "sortOrder": 6
     },
     {
       "id": "SUBJ_GK",
       "title": "Odisha GK",
-      "subtitle": "History, Geography & Culture",
-      "topics": [
-        "Temples",
-        "Rivers",
-        "Dynasties",
-        "Schemes"
-      ],
+      "subtitle": "Topic-wise MCQ Practice",
+      "topics": [],
       "iconKey": "PUBLIC",
       "demoPaperId": "DEMO_SUBJ_GK",
       "isPaid": false,
       "priceInr": 0,
-      "sortOrder": 4
+      "sortOrder": 6
     },
     {
       "id": "SUBJ_POLITY",
