@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-05T18:13:36.516Z",
+  "appSettings": {
+    "featuredPaperId": "DEMO_OSSC_CGLRE",
+    "announcementText": ""
+  },
+  "boards": [
+    {
+      "boardId": "OPSC",
+      "title": "OPSC",
+      "subtitle": "OAS, ASO & Civil Services",
+      "iconKey": "ACCOUNT_BALANCE",
+      "sortOrder": 0
+    },
+    {
+      "boardId": "OSSC",
+      "title": "OSSC",
+      "subtitle": "CGLRE, CHSL, CTSRE & JE",
+      "iconKey": "ACCOUNT_BALANCE",
+      "sortOrder": 1
+    },
+    {
+      "boardId": "OSSSC",
+      "title": "OSSSC",
+      "subtitle": "CRE, Nursing & Forest Guard",
+      "iconKey": "GROUPS",
+      "sortOrder": 2
+    }
+  ],
+  "categories": [
+    {
+      "id": "OPSC_ASO",
+      "board": "OPSC",
+      "shortTitle": "ASO",
+      "topBarTitle": "OPSC – ASO",
+      "bannerTag": "OPSC",
+      "bannerBigTitle": "ASO",
+      "bannerSubtitle": "Assistant Section Officer Exam",
+      "leftCardSubtitle": "Full Length",
+      "rightCardTitle": "Previous Year",
+      "rightCardSubtitle": "Questions (PYQ)",
+      "highlightHeading": "ASO Exam Highlights",
+      "highlightBullets": [
+        "General Awareness & Reasoning",
+        "Mathematics & Mental Ability",
+        "English & Odia Language"
+      ],
+      "bannerArtwork": "CAPITOL_DOC",
+      "highlightArtwork": "TARGET",
+      "demoPaperId": "DEMO_OPSC_ASO",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 0
+    },
+    {
+      "id": "OSSC_CGLRE",
+      "board": "OSSC",
+      "shortTitle": "CGLRE",
+      "topBarTitle": "OSSC – CGLRE",
+      "bannerTag": "OSSC",
+      "bannerBigTitle": "CGLRE",
+      "bannerSubtitle": "Combined Graduate Level Exam",
+      "leftCardSubtitle": "Full Length",
+      "rightCardTitle": "Previous Year",
+      "rightCardSubtitle": "Questions (PYQ)",
+      "highlightHeading": "CGLRE Exam Highlights",
+      "highlightBullets": [
+        "Arithmetic & Data Interpretation",
+        "Logical Reasoning & Computer",
+        "Odisha GK & Current Events"
+      ],
+      "bannerArtwork": "CGLRE_DOC",
+      "highlightArtwork": "TARGET",
+      "demoPaperId": "DEMO_OSSC_CGLRE",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 1
+    },
+    {
+      "id": "OSSC_CHSL",
+      "board": "OSSC",
+      "shortTitle": "CHSL",
+      "topBarTitle": "OSSC – CHSL",
+      "bannerTag": "OSSC",
+      "bannerBigTitle": "CHSL",
+      "bannerSubtitle": "10+2 Level Recruitment Exam",
+      "leftCardSubtitle": "Full Length",
+      "rightCardTitle": "Previous Year",
+      "rightCardSubtitle": "Questions (PYQ)",
+      "highlightHeading": "CHSL Exam Highlights",
+      "highlightBullets": [
+        "10+2 Level General Studies",
+        "Arithmetic & Computer Basics",
+        "Odia & English Grammar"
+      ],
+      "bannerArtwork": "GRAD_CAP",
+      "highlightArtwork": "GEAR_CLOCK",
+      "demoPaperId": "DEMO_OSSC_CHSL",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 2
+    },
+    {
+      "id": "OSSC_CTSRE",
+      "board": "OSSC",
+      "shortTitle": "CTSRE",
+      "topBarTitle": "OSSC – CTSRE",
+      "bannerTag": "OSSC",
+      "bannerBigTitle": "CTSRE",
+      "bannerSubtitle": "Combined Technical Services Exam",
+      "leftCardSubtitle": "Full Length",
+      "rightCardTitle": "Previous Year",
+      "rightCardSubtitle": "Questions (PYQ)",
+      "highlightHeading": "CTSRE Highlights",
+      "highlightBullets": [
+        "Preliminary & Technical Paper",
+        "DI, Reasoning & Computer",
+        "Engineering Aptitude"
+      ],
+      "bannerArtwork": "TECH_GEAR",
+      "highlightArtwork": "GEAR_CLOCK",
+      "demoPaperId": "DEMO_OSSC_CTSRE",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 3
+    },
+    {
+      "id": "OSSC_JE",
+      "board": "OSSC",
+      "shortTitle": "JE",
+      "topBarTitle": "OSSC – JE",
+      "bannerTag": "OSSC",
+      "bannerBigTitle": "JE",
+      "bannerSubtitle": "Junior Engineer (Civil / Mech)",
+      "leftCardSubtitle": "Full Length",
+      "rightCardTitle": "Previous Year",
+      "rightCardSubtitle": "Questions (PYQ)",
+      "highlightHeading": "JE Exam Highlights",
+      "highlightBullets": [
+        "Civil & Mechanical Technical MCQs",
+        "IS Codes & Estimation",
+        "General Studies Prelims"
+      ],
+      "bannerArtwork": "ENGINEER_HELMET",
+      "highlightArtwork": "HARD_HAT",
+      "demoPaperId": "DEMO_OSSC_JE",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 4
+    },
+    {
+      "id": "OSSSC_CRE",
+      "board": "OSSSC",
+      "shortTitle": "CRE",
+      "topBarTitle": "OSSSC – CRE",
+      "bannerTag": "OSSSC",
+      "bannerBigTitle": "CRE",
+      "bannerSubtitle": "RI, ARI, Amin, SFS & ICDS",
+      "leftCardSubtitle": "Full Length",
+      "rightCardTitle": "Previous Year",
+      "rightCardSubtitle": "Questions (PYQ)",
+      "highlightHeading": "CRE Exam Highlights",
+      "highlightBullets": [
+        "RI, ARI & Amin Combined Pattern",
+        "Odia, English, Math & GK",
+        "Computer Practical MCQs"
+      ],
+      "bannerArtwork": "CAPITOL_DOC",
+      "highlightArtwork": "BUILDING",
+      "demoPaperId": "DEMO_OSSSC_CRE",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 5
+    },
+    {
+      "id": "OSSSC_NURSING",
+      "board": "OSSSC",
+      "shortTitle": "Nursing",
+      "topBarTitle": "OSSSC – Nursing",
+      "bannerTag": "OSSSC",
+      "bannerBigTitle": "Nursing",
+      "bannerSubtitle": "Nursing Officer Recruitment",
+      "leftCardSubtitle": "Full Length",
+      "rightCardTitle": "Previous Year",
+      "rightCardSubtitle": "Questions (PYQ)",
+      "highlightHeading": "Nursing Officer Highlights",
+      "highlightBullets": [
+        "GNM / B.Sc Nursing Core Syllabus",
+        "Anatomy, Pharmacology & Midwifery",
+        "Clinical Scenario MCQs"
+      ],
+      "bannerArtwork": "MEDICAL_CLIPBOARD",
+      "highlightArtwork": "STETHOSCOPE",
+      "demoPaperId": "DEMO_OSSSC_NURSING",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 6
+    },
+    {
+      "id": "OSSSC_FOREST",
+      "board": "OSSSC",
+      "shortTitle": "Forest Guard",
+      "topBarTitle": "OSSSC – Forest Guard",
+      "bannerTag": "OSSSC",
+      "bannerBigTitle": "Forest Guard",
+      "bannerSubtitle": "Forest Guard, Forester & LSI",
+      "leftCardSubtitle": "Full Length",
+      "rightCardTitle": "Previous Year",
+      "rightCardSubtitle": "Questions (PYQ)",
+      "highlightHeading": "Forest Exam Highlights",
+      "highlightBullets": [
+        "General Science & Environment",
+        "Odisha Forests & Sanctuaries",
+        "Odia, English & Arithmetic"
+      ],
+      "bannerArtwork": "FOREST_TREES",
+      "highlightArtwork": "DEER_TREE",
+      "demoPaperId": "DEMO_OSSSC_FOREST",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 7
+    }
+  ],
+  "subjects": [
+    {
+      "id": "SUBJ_ENGLISH",
+      "title": "English",
+      "subtitle": "Grammar, Comprehension & Vocab",
+      "topics": [
+        "Tenses",
+        "Active/Passive",
+        "Error Spotting",
+        "Synonyms"
+      ],
+      "iconKey": "AUTO_STORIES",
+      "demoPaperId": "DEMO_SUBJ_ENGLISH",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 0
+    },
+    {
+      "id": "SUBJ_ODIA",
+      "title": "Odia",
+      "subtitle": "Odia Byakarana & Sahitya",
+      "topics": [
+        "Sandhi",
+        "Samasa",
+        "Roodhi",
+        "Suddha Asuddha"
+      ],
+      "iconKey": "TRANSLATE",
+      "demoPaperId": "DEMO_SUBJ_ODIA",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 1
+    },
+    {
+      "id": "SUBJ_MATH",
+      "title": "Mathematics",
+      "subtitle": "Arithmetic & Data Interpretation",
+      "topics": [
+        "Percentage",
+        "Ratio",
+        "Time & Work",
+        "Mensuration"
+      ],
+      "iconKey": "CALCULATE",
+      "demoPaperId": "DEMO_SUBJ_MATH",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 2
+    },
+    {
+      "id": "SUBJ_REASONING",
+      "title": "Reasoning",
+      "subtitle": "Verbal & Analytical Logic",
+      "topics": [
+        "Coding-Decoding",
+        "Blood Relations",
+        "Syllogism",
+        "Series"
+      ],
+      "iconKey": "PSYCHOLOGY",
+      "demoPaperId": "DEMO_SUBJ_REASONING",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 3
+    },
+    {
+      "id": "SUBJ_GK",
+      "title": "Odisha GK",
+      "subtitle": "History, Geography & Culture",
+      "topics": [
+        "Temples",
+        "Rivers",
+        "Dynasties",
+        "Schemes"
+      ],
+      "iconKey": "PUBLIC",
+      "demoPaperId": "DEMO_SUBJ_GK",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 4
+    }
+  ],
+  "shopSections": [
+    {
+      "id": "ODIA",
+      "title": "Odia Grammar Notes",
+      "subtitle": "Complete Odia Byakarana & Solved MCQs",
+      "iconKey": "MENU_BOOK",
+      "isPaid": false,
+      "priceInr": 0,
+      "mrpInr": 0,
+      "accessCode": "",
+      "linkedPaperId": "DEMO_SHOP_ODIA",
+      "features": [
+        "Free Starter Notes",
+        "Offline MCQ Set"
+      ],
+      "sortOrder": 0
+    },
+    {
+      "id": "ENGLISH",
+      "title": "English Mastery Pack",
+      "subtitle": "Grammar Rules + Exam Vocabulary Sets",
+      "iconKey": "AUTO_STORIES",
+      "isPaid": false,
+      "priceInr": 0,
+      "mrpInr": 0,
+      "accessCode": "",
+      "linkedPaperId": "DEMO_SHOP_ENGLISH",
+      "features": [
+        "Free Starter Pack",
+        "PYQ Practice"
+      ],
+      "sortOrder": 1
+    },
+    {
+      "id": "GK",
+      "title": "Odisha GK Pro Bundle",
+      "subtitle": "5000+ High-Yield Facts & Mock Tests",
+      "iconKey": "PUBLIC",
+      "isPaid": true,
+      "priceInr": 49,
+      "mrpInr": 149,
+      "accessCode": "ODISHA49",
+      "linkedPaperId": "DEMO_SHOP_GK",
+      "features": [
+        "Odisha History & Polity",
+        "District-Wise Notes",
+        "Offline Encrypted Packs"
+      ],
+      "sortOrder": 2
+    },
+    {
+      "id": "MATH",
+      "title": "Quantitative Math Pro",
+      "subtitle": "Shortcut Formulas + 500 Solved PYQs",
+      "iconKey": "CALCULATE",
+      "isPaid": true,
+      "priceInr": 79,
+      "mrpInr": 199,
+      "accessCode": "MATH79",
+      "linkedPaperId": "DEMO_SHOP_MATH",
+      "features": [
+        "DI & Arithmetic Mastery",
+        "Step-by-Step Solutions",
+        "Offline Practice"
+      ],
+      "sortOrder": 3
+    }
+  ],
+  "customSections": [],
+  "feedEntries": [
+    {
+      "id": "CA_DAILY_1",
+      "feedType": "CURRENT_AFFAIRS",
+      "tabTag": "Daily",
+      "board": "ALL",
+      "title": "Odisha Green Energy & Industrial Corridor Update",
+      "dateLabel": "Today",
+      "summary": "Key highlights for OPSC, OSSC & OSSSC prelims current affairs.",
+      "iconKey": "FACTORY",
+      "linkedPaperId": "DEMO_CA_DAILY",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 0
+    },
+    {
+      "id": "NOTIF_OSSC_1",
+      "feedType": "NOTIFICATION",
+      "tabTag": "OSSC",
+      "board": "OSSC",
+      "title": "OSSC CGLRE Exam Calendar & Prelims Schedule",
+      "dateLabel": "Latest Update",
+      "summary": "Download the syllabus-aligned mock test to practice offline.",
+      "iconKey": "CAMPAIGN",
+      "linkedPaperId": "DEMO_OSSC_CGLRE",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 1
+    }
+  ],
+  "papers": [
+    {
+      "paperId": "DEMO_OSSC_CGLRE",
+      "board": "OSSC",
+      "categoryId": "OSSC_CGLRE",
+      "sectionType": "PYQ",
+      "filterTag": "CGLRE",
+      "title": "CGLRE – 2023 (Prelims)",
+      "subtitle": "100 Questions • 120 Minutes",
+      "headlineMeta": "Previous Year Full Prelims Pack",
+      "totalQuestionsLabel": 100,
+      "actualMcqCount": 15,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "sizeKb": 140,
+      "questionsUrl": "",
+      "isEncrypted": false,
+      "isPaid": false,
+      "priceInr": 0,
+      "accessCode": ""
+    },
+    {
+      "paperId": "DEMO_OPSC_ASO",
+      "board": "OPSC",
+      "categoryId": "OPSC_ASO",
+      "sectionType": "MOCK",
+      "filterTag": "ASO",
+      "title": "OPSC ASO Full Mock #1",
+      "subtitle": "100 Questions • 90 Minutes",
+      "headlineMeta": "Secretariat ASO Pattern",
+      "totalQuestionsLabel": 100,
+      "actualMcqCount": 15,
+      "totalMarks": 100,
+      "durationMinutes": 90,
+      "sizeKb": 128,
+      "questionsUrl": "",
+      "isEncrypted": false,
+      "isPaid": false,
+      "priceInr": 0,
+      "accessCode": ""
+    },
+    {
+      "paperId": "DEMO_OSSSC_CRE",
+      "board": "OSSSC",
+      "categoryId": "OSSSC_CRE",
+      "sectionType": "MOCK",
+      "filterTag": "CRE",
+      "title": "OSSSC CRE (RI/ARI/Amin) Mock #1",
+      "subtitle": "100 Questions • 120 Minutes",
+      "headlineMeta": "Combined Recruitment Full Mock",
+      "totalQuestionsLabel": 100,
+      "actualMcqCount": 15,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "sizeKb": 132,
+      "questionsUrl": "",
+      "isEncrypted": false,
+      "isPaid": false,
+      "priceInr": 0,
+      "accessCode": ""
+    }
+  ]
+}
