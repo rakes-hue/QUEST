@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T18:44:34.486Z",
+  "updatedAt": "2026-12-05T18:48:41.179Z",
   "appSettings": {
     "featuredPaperId": "DEMO_OSSC_CGLRE",
     "announcementText": ""
@@ -415,6 +415,26 @@
     }
   ],
   "papers": [
+    {
+      "paperId": "OSSSC_FOREST_GUARD,_FORESTER,_EXCISE_CONSTABLE",
+      "board": "OSSSC",
+      "categoryId": "OSSSC_FOREST",
+      "sectionType": "PYQ",
+      "filterTag": "FORESTER",
+      "title": "OSSSC Forest Guard, Forester, Excise Constable 2025-26 (18-April-2026 - 1st Shift)",
+      "subtitle": "100 Questions • 120 Minutes",
+      "headlineMeta": "Offline MCQ Exam Pack",
+      "totalQuestionsLabel": 100,
+      "actualMcqCount": 100,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "sizeKb": 11,
+      "questionsUrl": "https://raw.githubusercontent.com/rakes-hue/QUEST/main/packs/EXAM_PACK_1796496382274.enc",
+      "isEncrypted": true,
+      "isPaid": false,
+      "priceInr": 0,
+      "accessCode": ""
+    },
     {
       "paperId": "DEMO_OSSC_CGLRE",
       "board": "OSSC",
