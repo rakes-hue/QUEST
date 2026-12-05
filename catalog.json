@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T18:13:36.516Z",
+  "updatedAt": "2026-12-05T18:43:10.851Z",
   "appSettings": {
     "featuredPaperId": "DEMO_OSSC_CGLRE",
     "announcementText": ""
@@ -302,6 +302,17 @@
       "isPaid": false,
       "priceInr": 0,
       "sortOrder": 4
+    },
+    {
+      "id": "SUBJ_POLITY",
+      "title": "Polity",
+      "subtitle": "Topic-wise MCQ Practice",
+      "topics": [],
+      "iconKey": "AUTO_STORIES",
+      "demoPaperId": "",
+      "isPaid": false,
+      "priceInr": 0,
+      "sortOrder": 5
     }
   ],
   "shopSections": [
