@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T15:00:47.404Z",
+  "updatedAt": "2026-12-06T18:13:01.374Z",
   "appSettings": {
     "featuredPaperId": "DEMO_OSSC_CGLRE",
     "announcementText": ""
@@ -390,6 +390,26 @@
     }
   ],
   "papers": [
+    {
+      "paperId": "OPSC_ASO_REASONING_MENTAL_ABILITY_MCQ",
+      "board": "OPSC",
+      "categoryId": "OPSC_ASO",
+      "sectionType": "MOCK",
+      "filterTag": "ALL",
+      "title": "OPSC ASO Reasoning Mental Ability MCQ",
+      "subtitle": "50 Questions • 120 Minutes",
+      "headlineMeta": "Offline MCQ Exam Pack",
+      "totalQuestionsLabel": 50,
+      "actualMcqCount": 50,
+      "totalMarks": 50,
+      "durationMinutes": 120,
+      "sizeKb": 818,
+      "questionsUrl": "https://raw.githubusercontent.com/rakes-hue/QUEST/main/packs/OPSC_ASO_REASONING_MENTAL_ABILITY_MCQ.json",
+      "isEncrypted": false,
+      "isPaid": false,
+      "priceInr": 0,
+      "accessCode": ""
+    },
     {
       "paperId": "OSSSC_LI_FG_FSTR_01_MAY_2024_3RD_SHIFT",
       "board": "OSSSC",
