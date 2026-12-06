@@ -1,0 +1,2106 @@
+{
+  "paperId": "OSSSC_LI_FG_FSTR_01_MAY_2024_3RD_SHIFT",
+  "title": "OSSSC LI, FG, FSTR 01 May 2024 3rd Shift",
+  "questions": [
+    {
+      "questionNumber": 1,
+      "subject": "English",
+      "questionText": "Fill in the blank with the correctly spelled word: The new employee displayed a high level of in her work.",
+      "questionTextOdia": "",
+      "options": [
+        "Proficciency",
+        "Profissiency",
+        "Profeciancy",
+        "Proficiency"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 2,
+      "subject": "English",
+      "questionText": "Read the following paragraph and then answer the questions given below by choosing the most appropriate option based on what is said in the paragraph: Importance of Renewable Energy Renewable energy sources, such as solar and wind power, are crucial for a sustainable future. Unlike fossil fuels, these sources are clean and do not contribute to greenhouse gas emissions. Solar panels harness the power of the sun to generate electricity, while wind turbines convert wind energy into usable power. Adopting renewable energy technologies is essential to mitigate climate change and reduce our dependence on finite resources. What is the focus of the paragraph?",
+      "questionTextOdia": "",
+      "options": [
+        "Fossil fuels",
+        "Importance of renewable energy",
+        "Climate change",
+        "Solar panels"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 3,
+      "subject": "English",
+      "questionText": "Read the following paragraph and then answer the questions given below by choosing the most appropriate option based on what is said in the paragraph: Importance of Renewable Energy Renewable energy sources, such as solar and wind power, are crucial for a sustainable future. Unlike fossil fuels, these sources are clean and do not contribute to greenhouse gas emissions. Solar panels harness the power of the sun to generate electricity, while wind turbines convert wind energy into usable power. Adopting renewable energy technologies is essential to mitigate climate change and reduce our dependence on finite resources. How do renewable energy sources differ from fossil fuels?",
+      "questionTextOdia": "",
+      "options": [
+        "They are finite",
+        "They contribute to greenhouse gas emissions",
+        "They are clean and sustainable",
+        "They are expensive"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 4,
+      "subject": "English",
+      "questionText": "Read the following paragraph and then answer the questions given below by choosing the most appropriate option based on what is said in the paragraph: Importance of Renewable Energy Renewable energy sources, such as solar and wind power, are crucial for a sustainable future. Unlike fossil fuels, these sources are clean and do not contribute to greenhouse gas emissions. Solar panels harness the power of the sun to generate electricity, while wind turbines convert wind energy into usable power. Adopting renewable energy technologies is essential to mitigate climate change and reduce our dependence on finite resources. What role do solar panels play in generating electricity?",
+      "questionTextOdia": "",
+      "options": [
+        "Convert wind energy",
+        "Contribute to greenhouse gas emissions",
+        "Depend on finite resources",
+        "Harness the power of the sun"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 5,
+      "subject": "English",
+      "questionText": "Choose the word that means \"extremely happy\":",
+      "questionTextOdia": "",
+      "options": [
+        "Gloomy",
+        "Somber",
+        "Jubilant",
+        "Melancholic"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 6,
+      "subject": "English",
+      "questionText": "Choose the correct option that completes the sentence logically and grammatically: We always went to the riverside the weather was sunny.",
+      "questionTextOdia": "",
+      "options": [
+        "of",
+        "when",
+        "like",
+        "from"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 7,
+      "subject": "English",
+      "questionText": "Choose the correct option that completes the sentence logically and grammatically: I am not interested participating in the debate club.",
+      "questionTextOdia": "",
+      "options": [
+        "in",
+        "for",
+        "on",
+        "to"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 8,
+      "subject": "English",
+      "questionText": "What do the idiom \"let sleeping dogs lie\" mean?",
+      "questionTextOdia": "",
+      "options": [
+        "Avoid stirring up trouble or problems",
+        "Let the dogs sleep on the bed",
+        "Lie down with dogs",
+        "Wake up the dogs"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 9,
+      "subject": "English",
+      "questionText": "Choose the correct term for \"A person who walks in their sleep\":",
+      "questionTextOdia": "",
+      "options": [
+        "Walker",
+        "Somnambulist",
+        "Ignorant",
+        "Dreamer"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 10,
+      "subject": "English",
+      "questionText": "Choose the correct part of speech for the underlined word in the sentence. The Boy is talland Skinny.",
+      "questionTextOdia": "",
+      "options": [
+        "Verb",
+        "Adjective",
+        "Noun",
+        "Adverb"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 11,
+      "subject": "English",
+      "questionText": "Choose the correct question tag from the four options given, that completes the sentence logically and grammatically: We should help the needy, ?",
+      "questionTextOdia": "",
+      "options": [
+        "will we",
+        "can we",
+        "should we not",
+        "shouldn't we"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 12,
+      "subject": "English",
+      "questionText": "What does the term \"disperse\" mean?",
+      "questionTextOdia": "",
+      "options": [
+        "Gather",
+        "Scatter",
+        "Accumulate",
+        "Assemble"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 13,
+      "subject": "English",
+      "questionText": "Choose the antonym of the word \"robust\".",
+      "questionTextOdia": "",
+      "options": [
+        "Lusty",
+        "Strong",
+        "Feeble",
+        "Brawl"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 14,
+      "subject": "English",
+      "questionText": "Choose the option that best represents the antonym of the underlined word in the sentence. The children's exuberant laughter filled the playground, a stark contrast to the somber mood at the hospital.",
+      "questionTextOdia": "",
+      "options": [
+        "enthusiastic",
+        "playful",
+        "gloomy",
+        "joyful"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 15,
+      "subject": "English",
+      "questionText": "What is the Synonym for \"Acquire\"?",
+      "questionTextOdia": "",
+      "options": [
+        "lose",
+        "forfeit",
+        "abandon",
+        "obtain"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 16,
+      "subject": "English",
+      "questionText": "Choose the correct article in English grammar, that completes the sentence: Sun shines brightly.",
+      "questionTextOdia": "",
+      "options": [
+        "The",
+        "A",
+        "An",
+        "No Article Required"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 17,
+      "subject": "English",
+      "questionText": "What is the plural of \"goose\"?",
+      "questionTextOdia": "",
+      "options": [
+        "gooses",
+        "goosees",
+        "goos",
+        "geese"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 18,
+      "subject": "English",
+      "questionText": "In the following question, a sentence has been given in Active/Passive Voice. Out of the four alternative suggested, select the one which best expresses the same sentence in Passive/Active Voice. His hard work satisfied me.",
+      "questionTextOdia": "",
+      "options": [
+        "I was satisfied with his hard work.",
+        "I was satisfied at his hard work.",
+        "I am satisfying by his hard work.",
+        "I was satisfied for his hard work."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 19,
+      "subject": "English",
+      "questionText": "Add the appropriate punctuation: Despite feeling tired he decided to finish the project.",
+      "questionTextOdia": "",
+      "options": [
+        "period (.)",
+        "comma (,)",
+        "question mark (?)",
+        "exclamation mark (!)"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 20,
+      "subject": "English",
+      "questionText": "Which punctuation mark is used to indicate that a thing or a person belongs to somebody?",
+      "questionTextOdia": "",
+      "options": [
+        "Semicolon",
+        "Parentheses",
+        "Apostrophe",
+        "Exclamation Mark"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 21,
+      "subject": "English",
+      "questionText": "Which sentence is in the past perfect continuous tense?",
+      "questionTextOdia": "",
+      "options": [
+        "They are playing football in the park.",
+        "We go to the beach every summer.",
+        "He will have completed the task by tomorrow.",
+        "She had been waiting for an hour."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 22,
+      "subject": "English",
+      "questionText": "Arrange the following jumbled sentence into a coherent order: A. Play B. Read C. After D. Games E. Books F. School G. And H. We",
+      "questionTextOdia": "",
+      "options": [
+        "B-D-G-B-E-H-C-F",
+        "H-A-D-G-B-E-C-F",
+        "H-B-G-A-C-F-D",
+        "C-F-H-A-E-G-B-D"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 23,
+      "subject": "English",
+      "questionText": "Choose the correct part of speech for the underlined word in the sentence. The monkey quickly snatched the yellow banana.",
+      "questionTextOdia": "",
+      "options": [
+        "Noun",
+        "Verb",
+        "Adjective",
+        "Adverb"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 24,
+      "subject": "English",
+      "questionText": "Choose the option to correctly complete the sentence in the present tense: I chocolate ice cream.",
+      "questionTextOdia": "",
+      "options": [
+        "liked",
+        "like",
+        "likes",
+        "liking"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 25,
+      "subject": "English",
+      "questionText": "Choose the correct part of speech for the underlined word in each sentence. The students presented a fascinating project.",
+      "questionTextOdia": "",
+      "options": [
+        "Verb",
+        "Adverb",
+        "Adjective",
+        "Noun"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 26,
+      "subject": "Odia",
+      "questionText": "ଉତ୍ତରିଲା ମେଘ ବରଷେ ନାହିଁ । ଏଠାରେ ‘ଉତ୍ତରିଲା’ ଶବ୍ଦ କି ପ୍ରକାର ବିଶେଷଣ?",
+      "questionTextOdia": "",
+      "options": [
+        "ସଂଖ୍ୟା ବାଚକ ବିଶେଷଣ",
+        "କ୍ରିୟା ବାଚକ ବିଶେଷଣ",
+        "ଅବସ୍ଥା ବାଚକ ବିଶେଷଣ",
+        "ଗୁଣବାଚକ ବିଶେଷଣ"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 27,
+      "subject": "Odia",
+      "questionText": "‘ନିର୍ଗମନ’ ଶବ୍ଦର ଗଠନ ରୀତି କିପରି ହେବ ?",
+      "questionTextOdia": "",
+      "options": [
+        "ନିଃ – ଗମନ",
+        "ନୀର – ଗମ୍ – ଅନ",
+        "ନିଃ – ଗମ୍ – ଅନ୍",
+        "ନିର୍ – ଗମ୍ – ଅନ"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 28,
+      "subject": "Odia",
+      "questionText": "ଗୋବର ଗଣେଶ – ଏହି ରୂଢିଟିର ଅର୍ଥ କ’ଣ?",
+      "questionTextOdia": "",
+      "options": [
+        "ବିଦ୍ୟାରେ ପାରଙ୍ଗମ",
+        "ବହୁତ ଚତୁର",
+        "ନିର୍ବୋଧ",
+        "ଅସହାୟ"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 29,
+      "subject": "Odia",
+      "questionText": "ଜଗନ୍ନାଥ ଦାସଙ୍କ ଭାଗବତ କେଉଁ ଭାଷାରେ ରଚିତ ?",
+      "questionTextOdia": "",
+      "options": [
+        "ପ୍ରାକୃତ ଭାଷା",
+        "ଓଡ଼ିଆ ଭାଷା",
+        "ସଂସ୍କୃତ ଭାଷା",
+        "ପାଲି ଭାଷା"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 30,
+      "subject": "Odia",
+      "questionText": "ଅଳପ ଧନ ବିକଳ ମନ । ଏଠାରେ ‘ବିକଳ’ କି ପ୍ରକାର ବିଶେଷଣ ?",
+      "questionTextOdia": "",
+      "options": [
+        "ବିଶେଷଣର ବିଶେଷଣ",
+        "ପରିମାଣ ବାଚକ ବିଶେଷଣ",
+        "ଅବସ୍ଥା ବାଚକ ବିଶେଷଣ",
+        "ଗୁଣବାଚକ ବିଶେଷଣ"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 31,
+      "subject": "Odia",
+      "questionText": "‘ରମ୍ଭା’ ଶବ୍ଦ ର ପ୍ରତିଶବ୍ଦ ଲେଖ ।",
+      "questionTextOdia": "",
+      "options": [
+        "ଦାନବ",
+        "ଦେବତା",
+        "ପଣ୍ଡିତ",
+        "ମାନବ"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 32,
+      "subject": "Odia",
+      "questionText": "‘କୌରବ’ – ଏଠାରେ କେଉଁ ପ୍ରତ୍ୟୟ କେଉଁ ଅର୍ଥରେ ବ୍ୟବହୃତ?",
+      "questionTextOdia": "",
+      "options": [
+        "ବା, ଅପତ୍ୟ",
+        "ଅ, ଅପତ୍ୟ",
+        "ଅ, ଆଧିପତ୍ୟ",
+        "ଆ, ଆଧିପତ୍ୟ"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 33,
+      "subject": "Odia",
+      "questionText": "ଶିକ୍ଷକଙ୍କ ପିଲା ଫେଲ୍ ହେବା, _________ ପରି । ଉପଯୁକ୍ତ ରୂଢି ଦ୍ୱାରା ଶୂନ୍ୟ ସ୍ଥାନ ପୂରଣ କର।",
+      "questionTextOdia": "",
+      "options": [
+        "ଅଲଣା କଥା",
+        "ଆପଣା ସୁନା ଭେଣ୍ଡି",
+        "ବାଘ ଘରେ ମିରିଗ ନାଟ",
+        "ଦୀପତଳ ଅନ୍ଧାର"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 34,
+      "subject": "Odia",
+      "questionText": "ନିମ୍ନ ଲିଖିତ ମଧ୍ୟରୁ ଭିନ୍ନ ବିଶେଷ୍ୟ କେଉଁଟି ?",
+      "questionTextOdia": "",
+      "options": [
+        "ମହାନଦୀ",
+        "ଗଙ୍ଗା",
+        "କାବେରୀ",
+        "ନଦୀ"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 35,
+      "subject": "Odia",
+      "questionText": "ବାର ଶହ ବଢେଇ ବାର ବର୍ଷରେ କୋଣାର୍କ ମନ୍ଦିର ଗଢିଥିଲେ । ଏଠାରେ ‘ବାରଶହ’ କି ପ୍ରକାର ବିଶେଷଣ ?",
+      "questionTextOdia": "",
+      "options": [
+        "ଅବସ୍ଥାବାଚକ ବିଶେଷଣ",
+        "ସଂଖ୍ୟାବାଚକ ବିଶେଷଣ",
+        "ଗୁଣବାଚକ ବିଶେଷଣ",
+        "କ୍ରିୟା ବିଶେଷଣ"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 36,
+      "subject": "Odia",
+      "questionText": "ଗୋଡ ଟେକି ବସିବା – ଏହି ରୂଢିଟିର ଅର୍ଥ କ’ଣ?",
+      "questionTextOdia": "",
+      "options": [
+        "ବ୍ୟାୟାମ କରିବା",
+        "ଠକିବାକୁ ପ୍ରୟାସ କରିବା",
+        "ପ୍ରସ୍ତୁତ ହୋଇ ରହିବା",
+        "କିଛି କାମ ନକରିବା"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 37,
+      "subject": "Odia",
+      "questionText": "‘ଖେଳୁଖେଳୁ’ ଏହା କେଉଁ ପ୍ରକାର କ୍ରିୟା ?",
+      "questionTextOdia": "",
+      "options": [
+        "ସାହାଯ୍ୟକାରୀ କ୍ରିୟା",
+        "ଅସମାପିକା କ୍ରିୟା",
+        "ଅମିଶ୍ର କ୍ରିୟା",
+        "ସମାପିକା କ୍ରିୟା"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 38,
+      "subject": "Odia",
+      "questionText": "ନିମ୍ନ ଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ‘ସ୍ୱରୂପ’ ର ସଠିକ ଗଠନ ରୀତି ଅଟେ ?",
+      "questionTextOdia": "",
+      "options": [
+        "ସ୍ଵଃ - ରୂପ",
+        "ସ୍ୱଃ - ରୂପ",
+        "ସ୍ଵ - ରୂପ",
+        "ସୁ - ରୂପ"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 39,
+      "subject": "Odia",
+      "questionText": "କ୍ରିୟାବାଚକ ବିଶେଷ୍ୟର ସଂଜ୍ଞା କ’ଣ ?",
+      "questionTextOdia": "",
+      "options": [
+        "ଯାହା ଏକ ଅବସ୍ଥାକୁ ବୁଝାଏ।",
+        "ଯାହା ଜାତିର ନାମକୁ ବୁଝାଏ ।",
+        "ନିର୍ଦ୍ଦିଷ୍ଟ କାର୍ଯ୍ୟର ନାମକୁ ବୁଝାଏ",
+        "ଉପରୋକ୍ତ ସବୁ ଗୁଡିକ"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 40,
+      "subject": "Odia",
+      "questionText": "ଭାଷାର ପରିବର୍ତ୍ତନ ଯୋଗୁଁ ଗୋଟିଏ ଭାଷାରୁ ଅନେକ ଭାଷା ଓ ________ ସୃଷ୍ଟି ହୁଏ ?",
+      "questionTextOdia": "",
+      "options": [
+        "ଦେଶଜ ଭାଷା",
+        "ସରକାରୀ ଭାଷା",
+        "ଉପଭାଷା",
+        "ବୈଦେଶିକ ଭାଷା"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 41,
+      "subject": "Odia",
+      "questionText": "ଅନ୍ଧାରରେ ବାଡି ବୁଲାଇବା – ଏହି ରୂଢିଟିର ଅର୍ଥ କ’ଣ?",
+      "questionTextOdia": "",
+      "options": [
+        "ଅନୁମାନ କରିବା",
+        "କୌଣସି କାର୍ଯ୍ୟ ନକରିବା",
+        "ବୃଥା ପ୍ରୟାସ କରିବା",
+        "ବାହାଦୁରୀ ଦେଖାଇବା"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 42,
+      "subject": "Odia",
+      "questionText": "‘ବନ୍ଧନ’ ର ବିପରୀତ ଶବ୍ଦ କ’ଣ?",
+      "questionTextOdia": "",
+      "options": [
+        "ଉନ୍ମୁକ୍ତ",
+        "ମୋଚନ",
+        "ଖୋଲା",
+        "ଫାଙ୍କା"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 43,
+      "subject": "Odia",
+      "questionText": "‘ବାହାର’ ର ବିପରୀତ ଶବ୍ଦ କ’ଣ?",
+      "questionTextOdia": "",
+      "options": [
+        "ସହର",
+        "ଆହାର",
+        "ଘର",
+        "ଭିତର"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 44,
+      "subject": "Odia",
+      "questionText": "ସ୍ଵ + ଲୋକ – ସନ୍ଧିକଲେ କ’ଣ ହେବ ?",
+      "questionTextOdia": "",
+      "options": [
+        "ସ୍ଵଲୋକ",
+        "ସ୍ଵର୍ଗକ",
+        "ସୁରଲୋକ",
+        "ସ୍ଵର୍ଲୋକ"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 45,
+      "subject": "Odia",
+      "questionText": "ଅନ୍ଧ ବୁଝାମଣା – ଏହି ରୂଢିଟିର ଅର୍ଥ କ’ଣ?",
+      "questionTextOdia": "",
+      "options": [
+        "ଅନ୍ଧ ବ୍ୟକ୍ତି ପାଇଁ ନ୍ୟାୟ",
+        "କୌଣସି କାର୍ଯ୍ୟକୁ ନବୁଝିବା",
+        "ଉପଯୁକ୍ତ ନ୍ୟାୟ",
+        "ଅନ୍ୟାୟ ବିଚାର"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 46,
+      "subject": "Odia",
+      "questionText": "‘ବିହଙ୍ଗ’ ଶବ୍ଦ ର ପ୍ରତିଶବ୍ଦ ଲେଖ ।",
+      "questionTextOdia": "",
+      "options": [
+        "ବୃକ୍ଷ",
+        "ପୃଥ୍ୱୀ",
+        "ଆକାଶ",
+        "ଅଣ୍ଡଜ"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 47,
+      "subject": "Odia",
+      "questionText": "ମୁହୂର୍ମୁହୁଃ - ସନ୍ଧି ବିଚ୍ଛେଦ କଲେ କ’ଣ ହେବ?",
+      "questionTextOdia": "",
+      "options": [
+        "ମୁହୁ + ମୁହୁଃ",
+        "ମୁହୁଃ + ମୁହୁଃ",
+        "ମୁହୁର୍ + ମୁହୁଃ",
+        "ମୁହୁଁ + ମୁହୁଃ"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 48,
+      "subject": "Odia",
+      "questionText": "‘ପରିଣାମ’ ର ବିପରୀତ ଶବ୍ଦ କ’ଣ?",
+      "questionTextOdia": "",
+      "options": [
+        "ଅପରିଣାମ",
+        "ସୁପରିଣାମ",
+        "କୁପରିଣାମ",
+        "ନପରିଣାମ"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 49,
+      "subject": "Odia",
+      "questionText": "ଅତଏବ – ସନ୍ଧି ବିଚ୍ଛେଦ କଲେ କ’ଣ ହେବ?",
+      "questionTextOdia": "",
+      "options": [
+        "ଅତଃ + ଇବ",
+        "ଅତଃ + ଏବ",
+        "ଅତ + ଇବ",
+        "ଅତ + ଏବ"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 50,
+      "subject": "Odia",
+      "questionText": "ଆମେ ଯେତେବେଳେ ଅନ୍ୟମାନଙ୍କ ସହିତ କଥାବାର୍ତ୍ତା କରି ନିଜର ଭାବ ବିନିମୟ କରୁ ତାହା ଭାଷାର କେଉଁ ରୂପ ?",
+      "questionTextOdia": "",
+      "options": [
+        "ମିଶ୍ରିତ ରୂପ",
+        "ଶ୍ରବଣ ରୂପ",
+        "ପଠିତ ରୂପ",
+        "କଥୁତ ରୂପ"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 51,
+      "subject": "Arithmetic",
+      "questionText": "A merchant purchased 20 kgs of apples for Rs.2400. He then sold them at the rate of Rs.150 per kg. Find the profit percent.",
+      "questionTextOdia": "",
+      "options": [
+        "25% 25%",
+        "30%",
+        "20%",
+        "15%"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 52,
+      "subject": "Arithmetic",
+      "questionText": "Raju invested Rs.70,500 in ICICI bank. In two years how much compound interest will he get, if the first year rate of interest was 9% and second year had 2% more than first year?",
+      "questionTextOdia": "",
+      "options": [
+        "Rs 14.697.95",
+        "Reid FOF 5",
+        "Rs.14.897.95",
+        "Rs. 14,997.95"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 53,
+      "subject": "Arithmetic",
+      "questionText": "The average of 9 consecutive numbers is 40. What is the largest of these numbers?",
+      "questionTextOdia": "",
+      "options": [
+        "36",
+        "4é",
+        ". 40",
+        "324"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 54,
+      "subject": "Arithmetic",
+      "questionText": "Ais 30% more efficient than B. How much time will they take to complete a job working together, which A alone could have done in 23 days? (Approximate)",
+      "questionTextOdia": "",
+      "options": [
+        "18.5 days",
+        "13 davs",
+        "20.5 days",
+        "14 days"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 55,
+      "subject": "Arithmetic",
+      "questionText": ". simplify: 1 1 3 2",
+      "questionTextOdia": "",
+      "options": [
+        "l 6",
+        "1 6",
+        "5 6",
+        "0"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 56,
+      "subject": "Arithmetic",
+      "questionText": "If 25 workers can harvest a field in 20 days, how many days will it take for 50 workers to harvest the same field?",
+      "questionTextOdia": "",
+      "options": [
+        "10 days",
+        "5 days",
+        "15 days",
+        "20 days"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 57,
+      "subject": "Arithmetic",
+      "questionText": "What percent of 140 is 70?",
+      "questionTextOdia": "",
+      "options": [
+        "48%",
+        "52%",
+        "A5%",
+        "SO%"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 58,
+      "subject": "Arithmetic",
+      "questionText": "The product of the ages of A and B is 240. If twice the age of B is more than A's age by 4 years, what was B's age 2 years ago?",
+      "questionTextOdia": "",
+      "options": [
+        "40 years",
+        "10 years",
+        "25 years",
+        "20 years"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 59,
+      "subject": "Arithmetic",
+      "questionText": "Simplify: (12+8)+4x3-1=",
+      "questionTextOdia": "",
+      "options": [
+        "g",
+        "14 14",
+        "ii",
+        "10"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 60,
+      "subject": "Arithmetic",
+      "questionText": "A train travels at the speed of 80km/h. How many kilometers will it cover in 4 hours?",
+      "questionTextOdia": "",
+      "options": [
+        "320 km 320 km",
+        "300 km",
+        "20 km",
+        "80 km"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 61,
+      "subject": "Arithmetic",
+      "questionText": "Out of 80 apples in the crate, 20% were rotten. How many apples were good?",
+      "questionTextOdia": "",
+      "options": [
+        "16",
+        "28",
+        "44",
+        ""
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 62,
+      "subject": "Arithmetic",
+      "questionText": "If you roll a fair six-sided dice, what is the probability of rolling a number greater than 5?",
+      "questionTextOdia": "",
+      "options": [
+        "U3",
+        "12",
+        "1/6",
+        "2/3"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 63,
+      "subject": "Arithmetic",
+      "questionText": "If the ratio of boys to girls in a class is 3:4 and there are 21 students in total, how many boys are there?",
+      "questionTextOdia": "",
+      "options": [
+        "12",
+        "9g",
+        "8",
+        "8"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 64,
+      "subject": "Arithmetic",
+      "questionText": "What is the Highest Common Factor (HCF) of 20, 40 and 75? 10",
+      "questionTextOdia": "",
+      "options": [
+        "5",
+        "20",
+        "4",
+        ""
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 65,
+      "subject": "Arithmetic",
+      "questionText": "A sum of Rs.7000 is lent at an annual interest rate of 2%. What will be the simple interest after 2 years?",
+      "questionTextOdia": "",
+      "options": [
+        "Rs. 180",
+        "Rs. 300",
+        "Rs. 280 Rs. 280",
+        "Rs. 200"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 66,
+      "subject": "Arithmetic",
+      "questionText": "Tickets numbered 1 to 20 are mixed up and then a ticket is drawn at random. What is the probability that the ticket drawn has a number less than 10.",
+      "questionTextOdia": "",
+      "options": [
+        "of e0",
+        "11/20",
+        "1/2",
+        "L/4"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 67,
+      "subject": "Arithmetic",
+      "questionText": "A vendor buys 5 kgs of mangoes and 5 kgs of grapes from the market, each at Rs.100 per kg. He sells mangoes at Rs.150 per kg and grapes at Rs.90 per kg. What is his loss or gain percent?",
+      "questionTextOdia": "",
+      "options": [
+        "15% Loss",
+        "15% Profit",
+        "20% Profit",
+        "20% Loss"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 68,
+      "subject": "Arithmetic",
+      "questionText": "What is the Least Common Multiple (LCM) of 24 and 36?",
+      "questionTextOdia": "",
+      "options": [
+        "43",
+        "108",
+        "",
+        "96"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 69,
+      "subject": "Arithmetic",
+      "questionText": "The average of ten numbers is 50. If one number is included, the average becomes 48. What is the included number?",
+      "questionTextOdia": "",
+      "options": [
+        "58",
+        "20",
+        "28",
+        "49"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 70,
+      "subject": "Arithmetic",
+      "questionText": "simplify: 3-4(2-4) - 4425",
+      "questionTextOdia": "",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "11"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 71,
+      "subject": "Arithmetic",
+      "questionText": "simplify: 3.2 2 5",
+      "questionTextOdia": "",
+      "options": [
+        "5 7",
+        "15 15 4 4",
+        "5 10",
+        "6 10"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 72,
+      "subject": "Arithmetic",
+      "questionText": "If the cost price of an article is Rs.80 and the selling price is Rs.70, what is the loss percentage?",
+      "questionTextOdia": "",
+      "options": [
+        "13%",
+        "45%",
+        "10%",
+        "lab"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 73,
+      "subject": "Arithmetic",
+      "questionText": "If the 2 cousins are of same age and the total of their age is 50 years. What is the age of the 2 cousins?",
+      "questionTextOdia": "",
+      "options": [
+        "50 and 52",
+        "52 and 32",
+        "20 and 30",
+        "25 and 25"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 74,
+      "subject": "Arithmetic",
+      "questionText": "- Q lf2:9 2%: 18, then find the value of x ?",
+      "questionTextOdia": "",
+      "options": [
+        "12",
+        "6",
+        "18",
+        "Jj"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 75,
+      "subject": "Arithmetic",
+      "questionText": "The speed of sound in water is approximately 1500 meters per second. How long will it take for sound to travel a distance of 3 kilometers in water?",
+      "questionTextOdia": "",
+      "options": [
+        "2 seconds",
+        "10 seconds",
+        "50 seconds",
+        "500 seconds"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 76,
+      "subject": "General Knowledge",
+      "questionText": "an EPI é yaq ad Which Fort was built by the East India Company in GRAGIEA TA WI HAG Gel Cow gol oH Calcutta? FOIA ME MAl?",
+      "questionTextOdia": "",
+      "options": [
+        "Fort William ees’ Gael",
+        "Fort Hastings 6aic’ Slaerq",
+        "Fort Dalhousie SEE GORGIOD",
+        "Fort St. George"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 77,
+      "subject": "General Knowledge",
+      "questionText": "Charles Wilkins is famous for having done this translation from Sanskrit to English. Which was the book?",
+      "questionTextOdia": "",
+      "options": [
+        "Vedas",
+        "Bhagavad Gita WAS GiTol",
+        "Ramayana",
+        "History of Mohenjo Daro"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 78,
+      "subject": "General Knowledge",
+      "questionText": "; . . . Supriya Routary and Manisha Panna, are associated with which of the following sports event of Odisha?",
+      "questionTextOdia": "",
+      "options": [
+        "Kabaddi",
+        "Hockey",
+        "Foot ball Geen",
+        "Volley ball"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 79,
+      "subject": "General Knowledge",
+      "questionText": "The Stand up India scheme support entrepreneurship among: SC community only",
+      "questionTextOdia": "",
+      "options": [
+        "SC, ST and women SC, ST AG? Aa",
+        "Women only",
+        "ST community only",
+        ""
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 80,
+      "subject": "General Knowledge",
+      "questionText": "Which Article of the Indian Constitution states the directive principles of state policy on ‘Promotion of international peace and security’?",
+      "questionTextOdia": "",
+      "options": [
+        "Article 35",
+        "Article 51 eicaa 51",
+        "Article 50",
+        "Article 49"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 81,
+      "subject": "General Knowledge",
+      "questionText": ": . The solar energy reaching unit area at outer edge of the earth's atmosphere exposed perpendicularly to the rays of the Sun at the average distance between the Sun and earth is known as :",
+      "questionTextOdia": "",
+      "options": [
+        "Energy coefficient",
+        "Thermal power",
+        "Voltaic coefficient",
+        "Solar constant"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 82,
+      "subject": "General Knowledge",
+      "questionText": "In India, a motion of no confidence against the government may be introduced and passed by:",
+      "questionTextOdia": "",
+      "options": [
+        "Only the Lok Sabha Galen Smlat eta",
+        "Only the Rajya Sabha",
+        "Both Rajya Sabha and the Lok Sabha",
+        "The Chief Justice of India"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 83,
+      "subject": "General Knowledge",
+      "questionText": "The ICC \"Male Cricketer of the year\" award is named after which famous cricketer?",
+      "questionTextOdia": "",
+      "options": [
+        "Sir Garfield Sobers",
+        "Sir Clive Lloyd",
+        "Sir Richard Hadlee",
+        "Sir Donald Bradman"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 84,
+      "subject": "General Knowledge",
+      "questionText": "International women's day is celebrated on:",
+      "questionTextOdia": "",
+      "options": [
+        "March 1",
+        "March 8",
+        "March 11",
+        "March 13"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 85,
+      "subject": "General Knowledge",
+      "questionText": "In which year was the State of Uttaranchal renamed as Uttarakhand?",
+      "questionTextOdia": "",
+      "options": [
+        "2005",
+        "1999",
+        "2000",
+        "2007 2007"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 86,
+      "subject": "General Knowledge",
+      "questionText": "The first cricket player to be awarded Rajiv Gandhi Khel Ratna Award is.",
+      "questionTextOdia": "",
+      "options": [
+        "Rahul Dravid",
+        "Virat Kohli",
+        "MS Dhoni",
+        "Sachin Tendulkar"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 87,
+      "subject": "General Knowledge",
+      "questionText": "what is the currency of Bhutan?",
+      "questionTextOdia": "",
+      "options": [
+        "Kyat",
+        "Rupee",
+        "Taka",
+        "Ngultrum"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 88,
+      "subject": "General Knowledge",
+      "questionText": "‘Amuktamalyada' was authored by whom?",
+      "questionTextOdia": "",
+      "options": [
+        "Vemana",
+        "Srinatha",
+        "Pingali Suranna",
+        "Sri Krishna Devaraya igk Coe aled"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 89,
+      "subject": "General Knowledge",
+      "questionText": "PERT is a technique used for which one of the following? Railway Safety",
+      "questionTextOdia": "",
+      "options": [
+        "Project Management Core CAOIRA",
+        "Air Traffic Control",
+        "Electric Power Transmission",
+        ""
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 90,
+      "subject": "General Knowledge",
+      "questionText": "The headquarters of NATO is located in:",
+      "questionTextOdia": "",
+      "options": [
+        "Brussels geady",
+        "Paris",
+        "London",
+        "Hague"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 91,
+      "subject": "General Knowledge",
+      "questionText": "Which of the Indian languages is known as the \"Italian of the East\"?",
+      "questionTextOdia": "",
+      "options": [
+        "Telugu",
+        "Tamil",
+        "Hindi",
+        "English"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 92,
+      "subject": "General Knowledge",
+      "questionText": "syetern? year did India change to the decimal currency CRA eaen GAS ORG gg DIPAUER CQaCae GERI?",
+      "questionTextOdia": "",
+      "options": [
+        "1950",
+        "Te",
+        "1960",
+        "1947"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 93,
+      "subject": "General Knowledge",
+      "questionText": "What do you mean by a mixed economy?",
+      "questionTextOdia": "",
+      "options": [
+        "Modern and traditional industries",
+        "Income and price decrease",
+        "Foreign and domestic investments",
+        "Public and private sectors"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 94,
+      "subject": "General Knowledge",
+      "questionText": "Christopher Columbus was said to have sailed to the America under which country's flag?",
+      "questionTextOdia": "",
+      "options": [
+        "Italy",
+        "Spain",
+        "Portugal",
+        "France"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 95,
+      "subject": "General Knowledge",
+      "questionText": "What is the full form of \"EVM\"?",
+      "questionTextOdia": "",
+      "options": [
+        "Endless Voting Machine",
+        "Electronic Voting Machine",
+        "Electronic Voltage Machine",
+        "Electronic Visual Machine"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 96,
+      "subject": "General Knowledge",
+      "questionText": "Which Indian State is also referred to as the \"land of five rivers\"?",
+      "questionTextOdia": "",
+      "options": [
+        "Punjab",
+        "Karnataka",
+        "Andhra Pradesh",
+        "Bihar"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 97,
+      "subject": "General Knowledge",
+      "questionText": "\"281 AND BEYOND\" is the autobiography of which sports legend?",
+      "questionTextOdia": "",
+      "options": [
+        "Greg Chappell",
+        "Pullela Gopichand enn! scliole",
+        "Ravi Shastri",
+        "VVS Laxman VVS mael"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 98,
+      "subject": "General Knowledge",
+      "questionText": "Name the scientist who first used a glass prism to obtain the spectrum of sunlight?",
+      "questionTextOdia": "",
+      "options": [
+        "c.V. Raman",
+        "Lord Rayleigh",
+        "Isaac Newton",
+        "S. Chandrasekhar"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 99,
+      "subject": "General Knowledge",
+      "questionText": "Which of the following organisms derives its nutrition directly from other organisms?",
+      "questionTextOdia": "",
+      "options": [
+        "Paramecium",
+        "Aspergillus",
+        "Leech Ae",
+        "Plasmodium"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 100,
+      "subject": "General Knowledge",
+      "questionText": "Charles Correa was a distinguished:",
+      "questionTextOdia": "",
+      "options": [
+        "Literary Writer",
+        "Architect gag",
+        "Painter",
+        "Film maker"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 101,
+      "subject": "Computer Knowledge",
+      "questionText": "Each user of an email communication should possess",
+      "questionTextOdia": "",
+      "options": [
+        "Hard disk",
+        "Name",
+        "pen drive",
+        "a unique identifier, called email ID"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 102,
+      "subject": "Computer Knowledge",
+      "questionText": "utp is a",
+      "questionTextOdia": "",
+      "options": [
+        "File name",
+        "Protocol",
+        "Domain name",
+        "Document"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 103,
+      "subject": "Computer Knowledge",
+      "questionText": "Microsoft Word is a word processor developed by Microsoft. In MS-Word, Spelling Check is a feature available in which tab?",
+      "questionTextOdia": "",
+      "options": [
+        "Review",
+        "Home",
+        "File",
+        "Insert"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 104,
+      "subject": "Computer Knowledge",
+      "questionText": "Random Access Memory is not a memory.",
+      "questionTextOdia": "",
+      "options": [
+        "Permanent",
+        "Temporary",
+        "Costly",
+        "Primary"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 105,
+      "subject": "Computer Knowledge",
+      "questionText": "The minimum zoom supported by PowerPoint is _.",
+      "questionTextOdia": "",
+      "options": [
+        "20%",
+        "15%",
+        "5%",
+        "10%"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 106,
+      "subject": "Computer Knowledge",
+      "questionText": "the two kinds of main memory are:",
+      "questionTextOdia": "",
+      "options": [
+        "Random and sequential",
+        "Primary and secondary",
+        "ROM and RAM Gale] le? Ale]",
+        "Hardware and Software BISERQ “oP deiseo"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 107,
+      "subject": "Computer Knowledge",
+      "questionText": "what type of network is an intranet?",
+      "questionTextOdia": "",
+      "options": [
+        "SAN",
+        "WAN WAN",
+        "MAN",
+        "LAN LAN"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 108,
+      "subject": "Computer Knowledge",
+      "questionText": "Verification of a login name and password is known as",
+      "questionTextOdia": "",
+      "options": [
+        "Accessibility",
+        "Logging",
+        "Configuration",
+        "Authentication ZGASSERAG"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 109,
+      "subject": "Computer Knowledge",
+      "questionText": "A worksheet is made of columns and rows, wherein",
+      "questionTextOdia": "",
+      "options": [
+        "Both column and row run horizontally",
+        "columns run horizontally and rows run vertically",
+        "columns run vertically and rows run horizontally",
+        "the run is dependent on the application being used"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 110,
+      "subject": "Computer Knowledge",
+      "questionText": "what is the purpose of a subnet mask in networking?",
+      "questionTextOdia": "",
+      "options": [
+        "To control internet access",
+        "To identify the network and host portion of an IP address",
+        "To encrypt data during transmission",
+        "To allocate IP addresses dynamically"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 111,
+      "subject": "Computer Knowledge",
+      "questionText": "; ; What protocol is commonly used for sending and receiving emails over the internet?",
+      "questionTextOdia": "",
+      "options": [
+        "DTP",
+        "HTTPS",
+        "DNS",
+        "SMTP"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 112,
+      "subject": "Computer Knowledge",
+      "questionText": ". aes Q is a program which is installed on a computer system to spy on the system owner's activity and collects all the information which is misused afterwards.",
+      "questionTextOdia": "",
+      "options": [
+        "Firewall",
+        "Spyware",
+        "Trojan",
+        "Worms"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 113,
+      "subject": "Computer Knowledge",
+      "questionText": "The scrambling of code is known as .",
+      "questionTextOdia": "",
+      "options": [
+        "Firewall",
+        "Deception",
+        "Encryption IEGAAP",
+        "Permuting"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 114,
+      "subject": "Computer Knowledge",
+      "questionText": "Q What is the full form of DVR?",
+      "questionTextOdia": "",
+      "options": [
+        "Digital Versatile Recorder",
+        "Digital Visual Recorder",
+        "Digital Voice Recorder",
+        "Digital Video Recorder"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 115,
+      "subject": "Computer Knowledge",
+      "questionText": "A formula in Excel always begins with which symbol?",
+      "questionTextOdia": "",
+      "options": [
+        "Ctri+ C",
+        "Alt+ C",
+        "Alt+ F4",
+        "Ctri+ F5"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 116,
+      "subject": "Computer Knowledge",
+      "questionText": "The file attached to an email is called the",
+      "questionTextOdia": "",
+      "options": [
+        "Text",
+        "Attachment",
+        "File",
+        "Subject"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 117,
+      "subject": "Computer Knowledge",
+      "questionText": "provides process and memory management services that allow two or more tasks, jobs or programs to run simultaneously.",
+      "questionTextOdia": "",
+      "options": [
+        "Multitasking",
+        "Multiprocessing",
+        "Multicomputing",
+        "Multithreading FIMsAee"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 118,
+      "subject": "Computer Knowledge",
+      "questionText": "In OSI model, What does 'I' stand for?",
+      "questionTextOdia": "",
+      "options": [
+        "Implementation",
+        "Internet",
+        "Interconnection we asa'ar AG",
+        "Interface"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 119,
+      "subject": "Computer Knowledge",
+      "questionText": "Four directional (left, right, up, down) arrow keys that are arranged in an inverted T formation are",
+      "questionTextOdia": "",
+      "options": [
+        "Cursor control keys",
+        "Function keys",
+        "Special key",
+        "Alphanumeric key"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 120,
+      "subject": "Computer Knowledge",
+      "questionText": "Which command is used to close all the workbooks in Excel?",
+      "questionTextOdia": "",
+      "options": [
+        "Alt + F4",
+        "Ctrl + W",
+        "Ctrl + F4",
+        "Shift + Close"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 121,
+      "subject": "Computer Knowledge",
+      "questionText": "Which shortcut is used to Left . _ = align a MS PowerPoint 60 NG AIAITI GING AIMIAG EAGG ERA AAS SYSSS G4? paragraph in MS PowerPoint?",
+      "questionTextOdia": "",
+      "options": [
+        "Ctrl +b Ctrl +b",
+        "Ctri+ R Ctri+R",
+        "Ctri+M Ctri+ M",
+        "Ctrl + J Ctrl + J"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 122,
+      "subject": "Computer Knowledge",
+      "questionText": "Operating system that allows only one user to work on a computer at a time is known as '",
+      "questionTextOdia": "",
+      "options": [
+        "Multi-user Single-Tasking operating system",
+        "Real time operating system",
+        "a a Po",
+        "singe woul Ginygie rusniy vpuruuny youu Tit HGR GUE OIna eT"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 123,
+      "subject": "Computer Knowledge",
+      "questionText": "A vast network that connects computers all over the world?",
+      "questionTextOdia": "",
+      "options": [
+        "MS-office",
+        "Post-office",
+        "Intranets",
+        "Internet"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 124,
+      "subject": "Computer Knowledge",
+      "questionText": "Which shortcut key is used to “Display the Font dialog box” in MS word?",
+      "questionTextOdia": "",
+      "options": [
+        "Ctrit+A",
+        "Ctri+R",
+        "Ctri+B",
+        "Ctri+D Ctri+D"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 125,
+      "subject": "Computer Knowledge",
+      "questionText": "Which of the following is NOT classified as computer architecture?",
+      "questionTextOdia": "",
+      "options": [
+        "Oxford architecture 2IGSEe Alas",
+        "Harvard architecture",
+        "=",
+        "@"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 126,
+      "subject": "General Science",
+      "questionText": "A freely suspended magnet aligns in which direction?",
+      "questionTextOdia": "",
+      "options": [
+        "South - North",
+        "East - West",
+        "North - East",
+        "South - West"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 127,
+      "subject": "General Science",
+      "questionText": "Pyruvate is broken down to produce carbon dioxide, water and energy in the",
+      "questionTextOdia": "",
+      "options": [
+        "=",
+        "MILUCnunuria TAPROOT ara",
+        "Cytoplasm",
+        "Chloroplast"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 128,
+      "subject": "General Science",
+      "questionText": "Which kingdom comprises organisms that are primarily decomposers and absorb nutrients from their surroundings ?",
+      "questionTextOdia": "",
+      "options": [
+        "Protista",
+        "Animalia",
+        "Plantae",
+        "Fungi REQ"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 129,
+      "subject": "General Science",
+      "questionText": "scurvy is caused due to the deficiency of :",
+      "questionTextOdia": "",
+      "options": [
+        "vitamin B",
+        "vitamin D",
+        "vitamin A",
+        "vitamin C"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 130,
+      "subject": "General Science",
+      "questionText": "The dialyzing fluid has an osmotic pressure equal to",
+      "questionTextOdia": "",
+      "options": [
+        "Water",
+        "Urea",
+        "Saliva",
+        "Blood olay"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 131,
+      "subject": "General Science",
+      "questionText": "is the SI unit of electric charge.",
+      "questionTextOdia": "",
+      "options": [
+        "Volt",
+        "Fuse",
+        "Ampere",
+        "Coulomb aims]"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 132,
+      "subject": "General Science",
+      "questionText": "Which of the following substances are regulated under the Montreal Protocol?",
+      "questionTextOdia": "",
+      "options": [
+        "Nitrogen",
+        "Greenhouse gases",
+        "Methane",
+        "Chlorofluorocarbons SQIGSISCIGAlalaa"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 133,
+      "subject": "General Science",
+      "questionText": "Which chemical equation best describes how potassium and water react?",
+      "questionTextOdia": "",
+      "options": [
+        "K(s) + H2O(l) -> KOH(aq) + H2(g) + heat energy",
+        "2K(s) + 2H2O(l) -> 2KOH(aq) + H2(g) + heat energy",
+        "2K(s) + 2H2O(l) -> 2KOH(s) + 2H2(g) + heat energy",
+        "2KOH(s) + 2H2(g) -> 2K(s) + 2H2O(l) + heat energy"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 134,
+      "subject": "General Science",
+      "questionText": "is the SI unit of electric charge.",
+      "questionTextOdia": "",
+      "options": [
+        "Volt",
+        "Fuse",
+        "Ampere",
+        "Coulomb ame"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 135,
+      "subject": "General Science",
+      "questionText": "what are Convex lens also called? Scattering lens",
+      "questionTextOdia": "",
+      "options": [
+        "Converging lens",
+        "Contracting lens",
+        "Dispersive lens",
+        ""
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 136,
+      "subject": "General Science",
+      "questionText": "How is the concentration of hydroxide ions (OH’) affected when excess base is dissolved in a solution of sodium hydroxide?",
+      "questionTextOdia": "",
+      "options": [
+        "Increases ge QE!",
+        "Decreases",
+        "Remains constant",
+        "Becomes neutral"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 137,
+      "subject": "General Science",
+      "questionText": "Specialised cells to fix atmospheric nitrogen are called",
+      "questionTextOdia": "",
+      "options": [
+        "Chemicysts",
+        "Heterocysts ERESENAALA",
+        "Fungiocysts",
+        "Monocysts"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 138,
+      "subject": "General Science",
+      "questionText": "In which group of plants seeds are naked or not protected by fruits?",
+      "questionTextOdia": "",
+      "options": [
+        "Pteridophytes",
+        "Sepals",
+        "Angiosperm",
+        "Gymnosperm"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 139,
+      "subject": "General Science",
+      "questionText": "Uranium is a source of energy",
+      "questionTextOdia": "",
+      "options": [
+        "Renewable",
+        "Potential",
+        "Non-Renewable AE -Go1eQelGalGy",
+        "Kinetic"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 140,
+      "subject": "General Science",
+      "questionText": "How does the tube from the pollen grain reach the ovary after landing on the stigma? It grows through the petals",
+      "questionTextOdia": "",
+      "options": [
+        "It penetrates the ovule directly",
+        "It extends through the sepals",
+        "It travels along the style JG 64a ABS welal GS",
+        ""
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 141,
+      "subject": "General Science",
+      "questionText": "is the most commonly used base found in laboratories.",
+      "questionTextOdia": "",
+      "options": [
+        "Caustic soda GOR SAIC!",
+        "Gypsum",
+        "Sulphuric Acid dim] ole? “THe",
+        "Graphene"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 142,
+      "subject": "General Science",
+      "questionText": "________ is the term used to describe oGo1Q Q@ull SSG GAWAISA CHSSSS TRE] AU ERlOad WS the phenomenon where genetic variations 7 become common in a population due to > adal as OS pac ae ayo we . Pos ae) acu oS Molds survival advantage. AIG CAM TIE] Cia Ca MR SIOERlA @Qlahd |",
+      "questionTextOdia": "",
+      "options": [
+        "Genetic drift",
+        "Accidental survival",
+        "Natural selection GIlgoe Dealt",
+        "Genetic mutation"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 143,
+      "subject": "General Science",
+      "questionText": "One of the reasons for disruption in the ecosystem is",
+      "questionTextOdia": "",
+      "options": [
+        "Climate stability",
+        "Preserving habitats",
+        "Increased biodiversity",
+        "Killing of organisms in one trophic level"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 144,
+      "subject": "General Science",
+      "questionText": "which one of the following shows the correct relationship in terms of reactivity?",
+      "questionTextOdia": "",
+      "options": [
+        "Pb >WNa>Al",
+        "Na>Pb>Al",
+        "Na > Al > Pb Na > Al > Pb",
+        "Al > Pb >WNa"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 145,
+      "subject": "General Science",
+      "questionText": "What are substances that are broken down by biological processes said to be?",
+      "questionTextOdia": "",
+      "options": [
+        "Renewable",
+        "Synthetic",
+        "Biodegradable",
+        "Non - renewable"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 146,
+      "subject": "General Science",
+      "questionText": "The largest wind energy farm is in which state in India",
+      "questionTextOdia": "",
+      "options": [
+        "Tamil Nadu SIeIMalgs",
+        "Karnataka",
+        "Mumbai",
+        "Gujarat"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 147,
+      "subject": "General Science",
+      "questionText": "Q During which seasons is sugar stored in the root or stem tissue and transported to the buds that require energy for growth?",
+      "questionTextOdia": "",
+      "options": [
+        "Summer gic",
+        "Autumn",
+        "Winter",
+        "Springs Pes"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 148,
+      "subject": "General Science",
+      "questionText": "What is the pituitary gland's reaction to the hypothalamic hormone GnRH?",
+      "questionTextOdia": "",
+      "options": [
+        "Inhibits the release of growth hormone",
+        "Regulates posterior pituitary directly",
+        "Stimulates the synthesis and release of gonadotropins",
+        "Produces neurosecretory cells"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 149,
+      "subject": "General Science",
+      "questionText": "metal is the most malleable metal.",
+      "questionTextOdia": "",
+      "options": [
+        "Gold qa",
+        "Iron",
+        "Lead",
+        "Aluminum"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    },
+    {
+      "questionNumber": 150,
+      "subject": "General Science",
+      "questionText": "prevents short circuits in an electrical circuit Generator",
+      "questionTextOdia": "",
+      "options": [
+        "Fuse",
+        "Battery",
+        "UPS",
+        ""
+      ],
+      "correctOptionIndex": 0,
+      "explanation": ""
+    }
+  ]
+}
