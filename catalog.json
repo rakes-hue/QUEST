@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T14:35:22.610Z",
+  "updatedAt": "2026-12-06T14:35:40.183Z",
   "appSettings": {
     "featuredPaperId": "DEMO_OSSC_CGLRE",
     "announcementText": ""
@@ -390,6 +390,26 @@
     }
   ],
   "papers": [
+    {
+      "paperId": "OSSSC_LI_FG_FSTR_01_MAY_2024_3RD_SHIFT",
+      "board": "OSSSC",
+      "categoryId": "OSSSC_FOREST",
+      "sectionType": "PYQ",
+      "filterTag": "ALL",
+      "title": "OSSSC LI, FG, FSTR 01 May 2024 3rd Shift",
+      "subtitle": "150 Questions • 120 Minutes",
+      "headlineMeta": "Offline MCQ Exam Pack",
+      "totalQuestionsLabel": 150,
+      "actualMcqCount": 150,
+      "totalMarks": 150,
+      "durationMinutes": 120,
+      "sizeKb": 58,
+      "questionsUrl": "https://raw.githubusercontent.com/rakes-hue/QUEST/main/packs/OSSSC_LI_FG_FSTR_01_MAY_2024_3RD_SHIFT.json",
+      "isEncrypted": false,
+      "isPaid": false,
+      "priceInr": 0,
+      "accessCode": ""
+    },
     {
       "paperId": "OSSSC_FOREST_GUARD,_FORESTER,_EXCISE_CONSTABLE",
       "board": "OSSSC",
